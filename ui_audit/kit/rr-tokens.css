@@ -1,0 +1,93 @@
+/* ============================================================
+   ROB RUN UI 设计令牌 · 全部取自游戏实测（非估计）
+   来源：39,509 个 RectTransform 节点 / 6,140 个 TMP / 24,904 个 GraphicsPalette
+   用法：把「风格化」只改本文件的 --rr-* 值，组件层（rr-components.css）不要动。
+   ============================================================ */
+:root {
+  /* ---------- 1. 参考基准（实测：全部 Canvas 根 sizeDelta 一致） ---------- */
+  --rr-ref-w: 1920px;
+  --rr-ref-h: 1080px;
+  --rr-grid: 4px;                 /* 主栅格：间距众数全是 4 的倍数 */
+  --rr-pad-x: 16px;               /* m_Padding 众数 (16,16,4,4) */
+  --rr-pad-y: 4px;
+
+  /* ---------- 2. 色板（原作用色，按实例占比排序） ----------
+     ★ 换肤主入口：只改下面 4 条强调/表面色，即可整体换风格。
+       生产环境请同时替换游戏内 GraphicsPalette 的同色条目，才能全量生效。 */
+  --rr-ink:        #171514;   /* 12.76% 墨黑：深底 / 遮罩 */
+  --rr-surface:    #262525;   /*  3.35% 面板深灰 */
+  --rr-surface-2:  #3a3a37;   /*  1.66% 面板中灰 */
+  --rr-line:       #4d4c4e;   /*  0.99% 分隔 / 描边 */
+  --rr-bone:       #ede9e4;   /* 16.46% 骨白：面板 / 次级底 */
+  --rr-white:      #ffffff;   /* 39.32% 文字主色 */
+  --rr-dim:        #9a9894;   /*  6.04% 次级灰：说明 / 禁用 */
+  --rr-accent:     #c5fb31;   /* ★ 6.84% 主强调（品牌荧光绿） */
+  --rr-accent-2:   #fe1e7c;   /* ★ 5.17% 次强调（品红） */
+  --rr-danger:     #ff4848;   /*  3.92% 伤害 / 危险 */
+  --rr-gold:       #ffcb3e;   /*  0.59% 货币 / 奖励 */
+  --rr-info:       #00a6ec;   /*  0.51% 信息 */
+  --rr-warn:       #ff9635;   /*  0.46% 警示 */
+
+  /* ---------- 3. 字号阶（实测 75 档 → 收敛 8 档） ---------- */
+  --rr-fs-12: 12px;   /* 极小注脚 / 键位 */
+  --rr-fs-14: 14px;   /* 次要说明、表格 */
+  --rr-fs-16: 16px;   /* 正文基准（12.7%） */
+  --rr-fs-18: 18px;   /* 正文强调（12.2%） */
+  --rr-fs-24: 24px;   /* 区块标题 */
+  --rr-fs-28: 28px;   /* 主数值 / 大标题（16.8%，最高频） */
+  --rr-fs-40: 40px;   /* 弹窗主标题 */
+  --rr-fs-50: 50px;   /* 特大数字 */
+
+  /* ---------- 4. 间距阶（m_Spacing 实测众数 → 收敛 6 档） ---------- */
+  --rr-sp-1: 4px;     /* 图标↔文字 */
+  --rr-sp-2: 8px;     /* 同组控件 */
+  --rr-sp-3: 12px;    /* 按钮/输入框内水平留白 */
+  --rr-sp-4: 16px;    /* 容器内边距 */
+  --rr-sp-5: 20px;    /* 区块之间 */
+  --rr-sp-6: 32px;    /* 大分区 */
+
+  /* ---------- 5. 控件尺寸（实测中位数） ---------- */
+  --rr-btn-h: 50px;          /* 主按钮 PointerButtonView/ClickButtonView H50 */
+  --rr-btn-h-compact: 42px;  /* HoldPointerButtonView 42 */
+  --rr-btn-h-touch: 46.5px;  /* OnScreenButton 46.5 */
+  --rr-btn-w: 161px;         /* ControlActionBinderButton 恒定 161×50 */
+  --rr-btn-w-compact: 98px;  /* PointerButtonView W50 98 */
+  --rr-input-h: 50px;        /* InputFieldView 574×50 */
+  --rr-input-h-lg: 60px;     /* InputFieldWithErrorView 600×60 */
+  --rr-row-h: 28px;          /* ChatMessageView 539×28.1 */
+  --rr-notify-h: 64px;       /* GlobalNotificationView 1920×64 */
+
+  /* ---------- 6. 图标阶（实测 → 收敛 6 档） ---------- */
+  --rr-ico-18: 18px;   /* CompassArrowView */
+  --rr-ico-24: 24px;
+  --rr-ico-32: 32px;   /* SoundMarker */
+  --rr-ico-40: 40px;   /* NewContentIndicatorView */
+  --rr-ico-54: 54px;   /* 物品格（小） */
+  --rr-ico-90: 90px;   /* InventoryIconView 93×90 */
+  --rr-ico-hint: 33px; /* ★ TargetHintMarkerView 实测 33×33 */
+
+  /* ---------- 7. 条状件 ---------- */
+  --rr-hp-w: 284px;    /* HealthBarView */
+  --rr-hp-h: 12px;
+  --rr-armor-h: 10px;  /* SegmentedHealthBarView 338×10 */
+  --rr-bar-thin: 6px;  /* 底部全宽读条 1920×6 */
+
+  /* ---------- 8. 圆角/描边（建议值，序列化无此字段） ---------- */
+  --rr-r-ico: 4px;
+  --rr-r-btn: 6px;
+  --rr-r-card: 8px;
+  --rr-r-dialog: 12px;
+  --rr-stroke: 1px;
+  --rr-stroke-2: 2px;
+
+  /* ---------- 9. 字体 ---------- */
+  --rr-font: "Noto Sans SC", "Microsoft YaHei UI", system-ui, sans-serif;
+  --rr-font-mono: "Cascadia Mono", "JetBrains Mono", Consolas, monospace;
+
+  /* ---------- 10. 屏幕分区（实测带，距顶/距底） ---------- */
+  --rr-zone-top-notify: 210px;  /* 通知带顶边距屏顶 */
+  --rr-zone-bottom-name: 146px; /* 地点名距底 */
+  --rr-zone-bottom-bar: 7px;    /* 底部读条距底 */
+  --rr-safe-action: 3.5%;
+  --rr-safe-title: 5%;
+}

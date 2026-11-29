@@ -1,0 +1,64 @@
+# ROB RUN materials for plot_unlock_builder
+
+newmtl WoodTrimSheet_01_Deep_02
+Kd 0.6235 0.4777 0.3473
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WoodTrimSheet_01_BaseMap.png
+
+newmtl WoodTrimSheet_01_PaintedRed_02
+Kd 0.9686 0.4588 0.4706
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WoodTrimSheet_01_BaseMap.png
+
+newmtl MetalShelving_01
+Kd 0.9000 0.8710 0.8544
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalShelving_01_BaseMap.png
+
+newmtl RentBoard_02
+Kd 0.9151 0.9151 0.9151
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/RentBoard_02_BaseMap.png
+
+newmtl BeamMetal_01_Sand
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/BeamMetal_01_BaseMap.png
+
+newmtl CautionTape_01_RedWhite
+Kd 1.0000 0.3039 0.2500
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CautionTape_01_BaseMap.png
+
+newmtl RepairHangarCrane_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/RepairHangarCrane_01_BaseMap.png

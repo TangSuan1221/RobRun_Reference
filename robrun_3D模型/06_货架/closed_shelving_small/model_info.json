@@ -1,0 +1,12 @@
+{
+ "name": "closed_shelving_small",
+ "group": "06_货架",
+ "prefab": "Assets/Content/Generated/ShelvingEntityView/Runtime_ClosedShelvingSmall_01.prefab",
+ "nodes_parts": 2,
+ "meshes": 2,
+ "vertices": 1585,
+ "triangles": 1022,
+ "materials": 1,
+ "textures": 1,
+ "obj_bytes": 176820
+}

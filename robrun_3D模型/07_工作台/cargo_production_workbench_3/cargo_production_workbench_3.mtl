@@ -1,0 +1,100 @@
+# ROB RUN materials for cargo_production_workbench_3
+
+newmtl MetalShelving_01_Light
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalShelving_01_BaseMap.png
+
+newmtl Pipes_01_Metal_YellowRed
+Kd 0.0000 0.7500 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Pipes_01_BaseMap.png
+
+newmtl Motor_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Motor_01_BaseMap.png
+
+newmtl MethLab_ElectircStuff_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MethLab_ElectircStuff_01_BaseMap.png
+
+newmtl Ventilation_03
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Ventilation_03_BaseMap.png
+
+newmtl BeamMetal_01_RedVCClean
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/BeamMetal_01_BaseMap.png
+
+newmtl Plywood_02_Dusting_Garage
+Kd 0.9245 0.9245 0.9245
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Plywood_06_BaseMap.png
+
+newmtl Kitchen_01_BlackBlue
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Kitchen_01_BaseMap.png
+
+newmtl MethLab_01_Posters
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MethLab_01_Posters_BaseMap.png
+
+newmtl MethLab_ControlUnitBarrel_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MethLab_ControlUnitBarrel_01_BaseMap.png
+
+newmtl CargoWorkbench_MethBarrel_03
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CargoWorkbench_MethBarrel_03_BaseMap.png

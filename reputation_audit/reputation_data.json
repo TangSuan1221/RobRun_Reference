@@ -1,0 +1,308 @@
+{
+  "_meta": {
+    "game": "ROB RUN",
+    "source": "GameAssembly.dll 141.5MB (Capstone 5.0.7 反汇编) + dump.cs 2070513 行 + results/*.json",
+    "generated": "本会话",
+    "note": "三套独立进度货币：RobberAuthorityPoints / ImprisonmentYears(Reputation) / WantedPoints",
+    "confidence_legend": {
+      "certain": "反汇编或配置逐值绑定实证",
+      "inferred": "由签名/常量推定",
+      "unresolved": "未解出"
+    }
+  },
+
+  "A_robber_authority": {
+    "role": "战局内正向声望（强盗权威点）",
+    "classes": {
+      "config": "Models.References.RobberAuthority.RobberAuthorityPointsConfig (TypeDefIndex 1641)",
+      "defaults": "Models.ReferencesProject.Descriptions.RobberAuthority.RobberAuthorityPointsConfigs (TypeDefIndex 809, cctor RVA 0x39C2BA0, 1757 ins)",
+      "level_table": "RobberAuthorityLevelDescriptions (TypeDefIndex 807)",
+      "rules": "Models.Models.RobberAuthority.RobberAuthorityRules (TypeDefIndex 3537)",
+      "model": "RobberAuthorityModel (TypeDefIndex 3536)",
+      "serializer": "RobberAuthorityPointsConfigBinarySerializer (TypeDefIndex 1646)"
+    },
+
+    "field_order_certain": [
+      "StealItemPoints", "UnlockObjectPoints", "UnlockContainerPoints", "BreakColliderPoints",
+      "LootNodePoints", "HackSecurityPanelPoints", "BreakCameraPoints", "InterruptArrestingPoints",
+      "DamagePoints", "KillPoints", "ShotPoints", "FragExplosionPoints", "KnockoutPoints",
+      "SalePointModifiers", "CargoExchangePointModifiers", "ResolveEventPointModifiers",
+      "SetDrillPoints", "BreachTrunkPoints", "ChargeCumulativeItemPoints", "GetAccessPoints",
+      "initialLevelFunc", "startLevelByPartySizeLazy"
+    ],
+
+    "storage_offsets": {
+      "0x10": "StealItemPoints", "0x18": "UnlockObjectPoints", "0x20": "UnlockContainerPoints",
+      "0x28": "BreakColliderPoints", "0x30": "LootNodePoints", "0x38": "HackSecurityPanelPoints",
+      "0x40": "BreakCameraPoints", "0x48": "InterruptArrestingPoints",
+      "0x50": "DamagePoints (Lazy<Dict<PlayerRoleDescription,List<int>>>)",
+      "0x58": "KillPoints (Lazy<Dict<...>>)",
+      "0x60": "ShotPoints", "0x68": "FragExplosionPoints",
+      "0x70": "KnockoutPoints (Lazy<Dict<...>>)",
+      "0x78": "SalePointModifiers (List<float>)",
+      "0x80": "CargoExchangePointModifiers (List<float>)",
+      "0x88": "ResolveEventPointModifiers (List<float>)",
+      "0x90": "SetDrillPoints", "0x98": "BreachTrunkPoints",
+      "0xA0": "ChargeCumulativeItemPoints", "0xA8": "GetAccessPoints"
+    },
+
+    "gain_events": [
+      {"n": 1, "field": "StealItemPoints", "cn": "偷取物品", "dim": "物品档位"},
+      {"n": 2, "field": "UnlockObjectPoints", "cn": "撬锁（物体）", "dim": "目标档位"},
+      {"n": 3, "field": "UnlockContainerPoints", "cn": "撬锁（容器）", "dim": "容器档位"},
+      {"n": 4, "field": "BreakColliderPoints", "cn": "破坏碰撞体/障碍", "dim": "障碍档位"},
+      {"n": 5, "field": "LootNodePoints", "cn": "搜刮资源点", "dim": "资源点档位"},
+      {"n": 6, "field": "HackSecurityPanelPoints", "cn": "黑入安保面板", "dim": "面板档位"},
+      {"n": 7, "field": "BreakCameraPoints", "cn": "破坏监控摄像头", "dim": "摄像头档位"},
+      {"n": 8, "field": "InterruptArrestingPoints", "cn": "打断他人被逮捕", "dim": "目标档位"},
+      {"n": 9, "field": "DamagePoints", "cn": "造成伤害", "dim": "受害者角色 × 档位"},
+      {"n": 10, "field": "KillPoints", "cn": "击杀", "dim": "受害者角色 × 档位"},
+      {"n": 11, "field": "ShotPoints", "cn": "开枪射击", "dim": "武器档位"},
+      {"n": 12, "field": "FragExplosionPoints", "cn": "手雷爆炸命中", "dim": "手雷档位"},
+      {"n": 13, "field": "KnockoutPoints", "cn": "击倒", "dim": "角色 × 档位"},
+      {"n": 14, "field": "SetDrillPoints", "cn": "安放钻机", "dim": "钻机档位"},
+      {"n": 15, "field": "BreachTrunkPoints", "cn": "破开载具后备箱", "dim": "载具档位"},
+      {"n": 16, "field": "ChargeCumulativeItemPoints", "cn": "充满累积型物品", "dim": "物品档位"},
+      {"n": 17, "field": "GetAccessPoints", "cn": "获取通行权限", "dim": "门禁档位"}
+    ],
+
+    "modifier_fields": [
+      {"field": "SalePointModifiers", "cn": "出售战利品加成", "type": "List<float>"},
+      {"field": "CargoExchangePointModifiers", "cn": "换货加成", "type": "List<float>"},
+      {"field": "ResolveEventPointModifiers", "cn": "事件结算加成", "type": "List<float>"}
+    ],
+
+    "point_value_triples_certain": {
+      "distinct_immediates": [5000, 4500, 10000, 8000, 15000, 12000, 9000, 13000, 30000, 25000],
+      "triples": [
+        {"values": [5000, 4500, 4500], "occurrences": 6},
+        {"values": [10000, 8000, 8000], "occurrences": 5},
+        {"values": [15000, 12000, 12000], "occurrences": 2},
+        {"values": [10000, 9000, 9000], "occurrences": 1},
+        {"values": [15000, 13000, 13000], "occurrences": 1},
+        {"values": [30000, 25000, 25000], "occurrences": 2}
+      ],
+      "pattern": "[a, b, b] — 第1档比第2/3档高 11%~25%",
+      "note": "occurrences 来自外部产物已解出的 18 个 List；三元组↔字段名绑定未解"
+    },
+
+    "levels_certain": [
+      {"id": "level_1", "pointsRequired": 200000, "exchangeCargoRevenueAdditiveModifier": 0, "sellLootRevenueAdditiveModifier": 0},
+      {"id": "level_2", "pointsRequired": 300000, "exchangeCargoRevenueAdditiveModifier": 0.05, "sellLootRevenueAdditiveModifier": 0.10},
+      {"id": "level_3", "pointsRequired": 500000, "exchangeCargoRevenueAdditiveModifier": 0.10, "sellLootRevenueAdditiveModifier": 0.20},
+      {"id": "level_4", "pointsRequired": 800000, "exchangeCargoRevenueAdditiveModifier": 0.15, "sellLootRevenueAdditiveModifier": 0.35},
+      {"id": "level_5", "pointsRequired": 0, "exchangeCargoRevenueAdditiveModifier": 0.25, "sellLootRevenueAdditiveModifier": 0.50,
+       "note": "pointsRequired=0 是满级哨兵（NextLevel==null ↔ IsMaxLevel）"}
+    ],
+
+    "formulas": {
+      "pointsRequired": "PointsRequired(n) = 200000 + 100000 * n*(n-1)/2  (n=1..4)",
+      "level": "Level(points) = 满足 pointsRequired(L) <= points 的最高等级 L",
+      "pointsWithinLevel": "points - pointsRequired(Level)   // UI 进度条",
+      "revenue": "收益 = 基础 + AdditiveModifier（加算语义，字段名 Additive 明示）",
+      "startPoints": "SetStartPoints(model, partySize) 按 startLevelByPartySize 决定开局等级"
+    },
+
+    "rules_signatures_certain": [
+      "public static RobberAuthorityLevelDescription CalculateLevel(int points, out int pointsWithinLevel)",
+      "public static bool CheckRequiredLevel(RobberAuthorityLevelDescription currentLevel, RobberAuthorityLevelDescription requiredLevel)",
+      "public static void SetStartPoints(RobberAuthorityModel model, int partySize)",
+      "private static int GetLevelStartPoints(RobberAuthorityLevelDescription level)"
+    ],
+
+    "model_fields": {
+      "_points": "IPrimitiveData<int> @0x10",
+      "_maxPoints": "int @0x18",
+      "AuthorityLevelUpTs": "long @0x20 (升级时间戳)",
+      "AnalyticsPointsExceptSales": "int @0x28 (埋点：排除销售来源的点数，证明销售是独立来源通道)"
+    },
+
+    "settlement_side": {
+      "verdict": "服务端结算",
+      "evidence": [
+        "RobberAuthorityPointsConfig 有专用 BinarySerializer（网络协议载体）",
+        "dump.cs 全文中 17 个 *Points 列表的 getter 在客户端零读取点",
+        "RobberAuthorityPointsConfigs.Default 仅作兜底值"
+      ]
+    },
+
+    "unresolved": [
+      "三元素三元组 ↔ 17 个字段名的精确绑定",
+      "startLevelByPartySizeLazy 的默认队伍人数→等级表",
+      "3 个浮点列表（Sale/CargoExchange/ResolveEvent）的具体数值"
+    ]
+  },
+
+  "B_imprisonment_reputation": {
+    "role": "监狱服刑年数 = 本作的 Reputation，用于解锁外观",
+    "classes": {
+      "config": "Models.References.Prison.ImprisonmentYearsConfig (TypeDefIndex 1743, dump.cs:81384)",
+      "extensions": "Models.Utils.Extensions.ImprisonmentYearsExtensions (TypeDefIndex 133, dump.cs:7319)",
+      "enter_type": "Models.References.Prison.PrisonEnterTypeDescription (TypeDefIndex 1745)",
+      "registry": "ImprisonmentYearsRegistryData : DictionaryData<RegionClusterDescription, RegionImprisonmentYearsData> (TypeDefIndex 4964)",
+      "daily_limit": "ImprisonmentYearsDailyLimitData : CompositeData (TypeDefIndex 4962)",
+      "model": "ImprisonmentYearsModel (TypeDefIndex 3893)"
+    },
+
+    "config_values": {
+      "StartValue": 1,
+      "MaxValue": 10000,
+      "PrisonEscapeYears": 0,
+      "DocumentForgeryYears": null,
+      "RealmAssetsBaseYears": null,
+      "RealmAssetsValueForYear": 500000,
+      "MaxRealmAssetsYears": 40,
+      "MaxTotalYearsPerRealm": 40,
+      "DailyLimit": null,
+      "TotalLimit": 0,
+      "_note": "DailyLimit / TotalLimit 为客户单新增发现的两字段，客户端默认不可独立运行"
+    },
+
+    "config_field_offsets": {
+      "0x10": "StartValue", "0x14": "MaxValue", "0x18": "PrisonEscapeYears",
+      "0x1C": "DocumentForgeryYears", "0x20": "RealmAssetsBaseYears",
+      "0x24": "RealmAssetsValueForYear", "0x28": "MaxRealmAssetsYears",
+      "0x2C": "MaxTotalYearsPerRealm",
+      "0x30": "DailyLimit (ExpiringResourceDescription)",
+      "0x38": "TotalLimit (int)"
+    },
+
+    "gain_events": [
+      {"n": 1, "cn": "被捕入狱（领域存续期内）", "value": "PrisonEnterType.Years", "measured": 0},
+      {"n": 2, "cn": "被捕入狱（领域已结束）", "value": "PrisonEnterType.Years", "measured": 0},
+      {"n": 3, "cn": "资产没收折算", "value": "min(assets/500000, 40)", "measured": "动态"},
+      {"n": 4, "cn": "越狱", "value": "PrisonEscapeYears", "measured": 0},
+      {"n": 5, "cn": "伪造文件", "value": "DocumentForgeryYears", "measured": 0},
+      {"n": 6, "cn": "债务抵偿", "value": "DebtConfig.imprisonmentYearsBonus", "measured": 10, "detail": "DebtConfig.coinsAmount = 1000000"},
+      {"n": 7, "cn": "运营奖励年数", "value": "bonusYears 参数", "measured": "服务端下发"}
+    ],
+
+    "asset_value": {
+      "formula": "assetTotal = ThingMoney(物品) + VehicleMoney(载具)",
+      "note": "两类资产分别展示，折算刑期时合并计入"
+    },
+
+    "formulas_certain_disassembled": {
+      "CalculateRealmAssetsYears": {
+        "rva": "0x395DFA0",
+        "signature": "public static int CalculateRealmAssetsYears(int realmAssetsTotalValue)",
+        "code": "Math.Min(Cfg.RealmAssetsBaseYears + assets / Cfg.RealmAssetsValueForYear, Cfg.MaxRealmAssetsYears)",
+        "instantiated": "min(floor(assets / 500000), 40)",
+        "notes": "idiv 向下取整；499,999 资产 = 0 年（50 万整的硬阈值断点）"
+      },
+      "CalculatePrisonEnterTypeYears": {
+        "rva": "0x29E16D0",
+        "signature": "public static int CalculatePrisonEnterTypeYears(PrisonEnterTypeDescription t)",
+        "code": "return t.Years",
+        "measured": {"BeforeRealmLifetimeEnded": 0, "AfterRealmLifetimeEnded": 0},
+        "evidence": "cctor RVA 0x40C6170 中 xor r8d,r8d (years 参数恒 0)"
+      },
+      "CalculateYearsForRealmSession": {
+        "rva": "0x395E060",
+        "signature": "public static int CalculateYearsForRealmSession(PrisonEnterTypeDescription t, int realmAssetsTotalValue)",
+        "code": "Math.Max(0, Cfg.PrisonEscapeYears + Cfg.DocumentForgeryYears + t.Years + Math.Min(Cfg.RealmAssetsBaseYears + assets / Cfg.RealmAssetsValueForYear, Cfg.MaxRealmAssetsYears))",
+        "instantiated": "min(floor(assets / 500000), 40)   // 其余三项默认全 0",
+        "conclusion": "刑期 100% 由被没收资产决定，与击杀数无关"
+      },
+      "CalculateGrantedYears": {
+        "rva": "0x395DE40",
+        "signature": "public static ValueTuple<int,int,int> CalculateGrantedYears(int sessionYears, int bonusYears, int dailyEarnedYears, int currentYears)",
+        "pseudocode": [
+          "roomTotal   = Math.Max(0, Cfg.TotalLimit - currentYears)",
+          "giveBonus   = Math.Min(bonusYears, roomTotal)",
+          "roomDaily   = Math.Max(0, Cfg.DailyLimit.MaxValue - dailyEarnedYears)",
+          "capSession  = Math.Min(roomDaily, roomTotal - giveBonus)",
+          "giveSession = Math.Min(sessionYears, capSession)",
+          "return (giveSession, giveBonus, sessionYears - giveSession - giveBonus + bonusYears)"
+        ],
+        "semantics": {
+          "item1": "实发本局刑期年数",
+          "item2": "实发奖励年数",
+          "item3": "溢出未发放年数（UI 显示用）"
+        },
+        "rules": [
+          "奖励年数优先占用额度（giveBonus 先扣）",
+          "每日上限 (DailyLimit.MaxValue，按周期重置) 与 领域总上限 (TotalLimit) 双截断",
+          "TotalLimit 客户端默认 0 → roomTotal=0 → 实发恒 0，证明该值必由服务端下发"
+        ]
+      }
+    },
+
+    "storage_bucketing": "按 RegionClusterDescription（区域簇/领域）分别累计；每簇 MaxTotalYearsPerRealm=40 上限；PrisonEnterType 标记领域是否已结束（领域为赛季制，有生命周期）",
+
+    "spend_side": {
+      "claim_check": "ReputationMessageRule.CanClaimImprisonmentAward(award, index) — 当前年数 − 已领取年数 > 0",
+      "claim_exec": "Task<bool> UnlockAndSetAward(award, claimedModel, yearsModel, notification, l10n, IRoomConnection, locationDesc, sound, customization, sex) — 异步 + 服务端验证",
+      "required_years": "ReputationRule.GetRequiredImprisonmentYears(TattooDescription tattoo, int sectionIndex)",
+      "tattoo_thresholds": "TattooDescription.GradeImprisonmentYears: IReadOnlyList<int>",
+      "cumulative_verdict": "累积阈值（非增量）— GetRequiredImprisonmentYears 返回单个 int 总门槛，MaxGrade == Count-1",
+      "unlock_location": "LocationTattooUnlockDescription { Position, EntityId, InteractPoint, InteractDescription, InteractIgnoreStaticBodies } — 必须走到监狱纹身机前长按",
+      "client_tattoo_table": "Tattoo/TattooDescriptions 仅 2 行（no_tattoo / 0），gradeImprisonmentYears 全 null → 门槛表不在客户端"
+    },
+
+    "reward_types_11": ["纹身(头/身/手/脚 四部位)", "男性身体皮肤", "女性身体皮肤", "背包", "面罩", "钥匙扣", "武器皮肤", "表情", "车", "直升机", "(仅 TattooGrade 无标志)"],
+
+    "unresolved": ["纹身各级具体年数门槛（服务端/未解 bundle）", "TotalLimit / DailyLimit 的线上实际值"]
+  },
+
+  "C_wanted_points": {
+    "role": "战局内负向点数（被追捕），非声望但与声望因果链相接",
+    "classes": {"config": "Models.References.WantedPoints.WantedPointsConfig (TypeDefIndex 1406)", "defaults": "WantedPointsConfigs (TypeDefIndex 732, cctor RVA 0x4B12E50)"},
+    "defaults_certain": {
+      "MaxPoints": 3,
+      "NpcKillPoints": 1,
+      "PointsByKilledPlayersRoles": "{角色: 1}",
+      "KilledByCopSalaryReward": 5000,
+      "KilledByCopEquipCostPercentReward": 0.05,
+      "ArrestRobberReward": 15000,
+      "ArrestRobberCharacterCostModifier": 0.30
+    },
+    "disasm_proof": [
+      "movss xmm0, [0.3]   ; arrestRobberCharacterCostModifier",
+      "movss xmm1, [0.05]  ; killedByCopEquipCostPercentReward",
+      "mov edx, 3          ; maxPoints",
+      "mov r8d, 1          ; npcKillPoints",
+      "mov dword ptr [rsp+0x30], 0x3a98  ; arrestRobberReward = 15000",
+      "mov dword ptr [rsp+0x20], 0x1388  ; killedByCopSalaryReward = 5000",
+      "call 0x184085980    ; WantedPointsConfig..ctor"
+    ]
+  },
+
+  "D_loop": "盗抢 → 权威点↑(A) 且 通缉点↑(C) → 警察逮捕(赏金 15000) → 没收资产 → 刑期=min(资产/500000,40)(B) → 纹身机长按 → 11 类外观解锁 → 下一局穿新外观",
+
+  "E_design_principles": [
+    "惩罚即进度：坐牢不是失败，是外观解锁进度条（负反馈转正反馈）",
+    "满级质变：前四级等差吊胃口，level_5 卖货加成直接翻到 0.50 给成就感",
+    "闸门在服务端：DailyLimit/TotalLimit 不下发客户端，运营可调速率而不发版",
+    "刑期只由资产决定：杀人不加刑，只有「你带进去多少」才算数"
+  ],
+
+  "F_reproduction_numbers": {
+    "authority_point_triples": [[5000, 4500, 4500], [10000, 8000, 8000], [15000, 12000, 12000], [30000, 25000, 25000]],
+    "authority_level_thresholds": [200000, 300000, 500000, 800000],
+    "authority_revenue_modifiers": {"exchangeCargo": [0, 0.05, 0.10, 0.15, 0.25], "sellLoot": [0, 0.10, 0.20, 0.35, 0.50]},
+    "imprisonment": {"assetsPerYear": 500000, "maxAssetYears": 40, "maxYearsPerRealm": 40, "maxValue": 10000, "startValue": 1},
+    "wanted": {"maxPoints": 3, "npcKill": 1, "arrestBounty": 15000, "copKillCompensation": 5000, "equipRefund": 0.05},
+    "debt": {"coinsAmount": 1000000, "imprisonmentYearsBonus": 10}
+  },
+
+  "G_rva_index": {
+    "CalculateYearsForRealmSession": "0x395E060",
+    "CalculateGrantedYears": "0x395DE40",
+    "CalculateRealmAssetsYears": "0x395DFA0",
+    "CalculatePrisonEnterTypeYears": "0x29E16D0",
+    "PrisonEnterTypeDescription_cctor": "0x40C6170",
+    "RobberAuthorityPointsConfigs_cctor": "0x39C2BA0",
+    "WantedPointsConfigs_cctor": "0x4B12E50",
+    "RobberAuthorityPointsConfigs_New": "0x39C28F0",
+    "WantedPointsConfig_ctor": "0x184085980_VA"
+  },
+
+  "H_pe_sections": {
+    ".text": {"vaddr": "0x1000", "rawptr": "0x400"},
+    "il2cpp": {"vaddr": "0x7AA000", "rawptr": "0x7A8600"},
+    ".rdata": {"vaddr": "0x6799000", "rawptr": "0x6797200"},
+    ".data": {"vaddr": "0x7FA2000", "rawptr": "0x7F9FA00"},
+    "_imageBase": "0x180000000"
+  }
+}

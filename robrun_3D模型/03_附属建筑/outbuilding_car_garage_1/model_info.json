@@ -1,0 +1,12 @@
+{
+ "name": "outbuilding_car_garage_1",
+ "group": "03_附属建筑",
+ "prefab": "Assets/Content/Generated/Plots/outbuilding_car_garage_1/outbuilding_car_garage_1_Runtime.prefab",
+ "nodes_parts": 60,
+ "meshes": 60,
+ "vertices": 30331,
+ "triangles": 22339,
+ "materials": 45,
+ "textures": 36,
+ "obj_bytes": 3798157
+}

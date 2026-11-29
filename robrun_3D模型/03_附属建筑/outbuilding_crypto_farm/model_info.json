@@ -1,0 +1,12 @@
+{
+ "name": "outbuilding_crypto_farm",
+ "group": "03_附属建筑",
+ "prefab": "Assets/Content/Generated/Plots/outbuilding_crypto/outbuilding_crypto_Runtime.prefab",
+ "nodes_parts": 806,
+ "meshes": 806,
+ "vertices": 51342,
+ "triangles": 30584,
+ "materials": 36,
+ "textures": 20,
+ "obj_bytes": 6116350
+}

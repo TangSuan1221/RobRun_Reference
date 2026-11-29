@@ -1,0 +1,12 @@
+{
+ "name": "cargo_production_workbench_3",
+ "group": "07_工作台",
+ "prefab": "Assets/Content/Generated/CargoProductionWorkbench/CargoProductionWorkbenchTable_03_Runtime.prefab",
+ "nodes_parts": 12,
+ "meshes": 12,
+ "vertices": 8221,
+ "triangles": 7056,
+ "materials": 11,
+ "textures": 11,
+ "obj_bytes": 1036755
+}

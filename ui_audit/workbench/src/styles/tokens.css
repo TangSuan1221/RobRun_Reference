@@ -1,0 +1,33 @@
+/* 工作台外壳主题（照 preview/style.css 的令牌：#171514 / #ede9e4 / #c5fb31 / #fe1e7c / #ff4848 / #ffcb3e / #00a6ec）
+   注意：这里是"工作台自身"的颜色；画板里的 UI 颜色走 --rr-* / --c-* 变量（换肤只影响画板）。 */
+:root {
+  --bg: #171514;
+  --bg1: #1b1918;
+  --bg2: #1e1b1a;
+  --bg3: #262525;
+  --bg4: #2e2c2a;
+  --well: #0f0e0d;
+  --line: #333130;
+  --line2: #403e3c;
+  --tx: #ede9e4;
+  --tx-dim: #9a9894;
+  --tx-faint: #6b6866;
+  --lime: #c5fb31;
+  --lime-ink: #14170a;
+  --lime-deep: #4e6b16;
+  --magenta: #fe1e7c;
+  --red: #ff4848;
+  --amber: #ffcb3e;
+  --blue: #00a6ec;
+  --orange: #ff9635;
+  --k-btn: #c5fb31;
+  --k-txt: #fe1e7c;
+  --k-img: #00a6ec;
+  --k-panel: #ffcb3e;
+  --k-dlg: #ff4848;
+  --k-misc: #9a9894;
+  --mono: "Cascadia Mono", "JetBrains Mono", Consolas, "Sarasa Mono SC", monospace;
+  --sans: "Noto Sans SC", "Microsoft YaHei UI", system-ui, sans-serif;
+  --r: 4px;
+  --row: 22px;
+}

@@ -1,0 +1,134 @@
+/* 画板与节点（layers）。节点一律绝对定位；不使用 flex/grid 去"猜"排布。 */
+
+.stage { position: relative; flex: 1; min-height: 0; overflow: hidden; background: var(--well);
+  background-image: radial-gradient(#ffffff0d 1px, transparent 1px); background-size: 24px 24px; }
+.stage.panning, .stage.space { cursor: grab; }
+.stage.panning:active { cursor: grabbing; }
+.world { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+
+.artboard { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: #0b0a0a;
+  box-shadow: 0 0 0 calc(1px * var(--iz)) var(--line2), 0 30px 80px #000a; }
+.artboard.clipboard { overflow: hidden; }
+.artboard-title { position: absolute; left: 0; bottom: 100%; padding-bottom: calc(6px * var(--iz));
+  font: 500 calc(12px * var(--iz)) var(--sans); color: var(--tx-dim); white-space: nowrap; pointer-events: none; }
+.artboard-title b { color: var(--tx); font-weight: 600; }
+.artboard-title i { font-style: normal; color: var(--lime); font-family: var(--mono); margin-left: calc(8px * var(--iz)); }
+
+.artboard.grid::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 9000;
+  background-image:
+    repeating-linear-gradient(90deg, #ffffff0b 0 1px, transparent 1px 8px),
+    repeating-linear-gradient(0deg, #ffffff0b 0 1px, transparent 1px 8px),
+    repeating-linear-gradient(90deg, #ffffff1c 0 1px, transparent 1px 120px),
+    repeating-linear-gradient(0deg, #ffffff1c 0 1px, transparent 1px 120px); }
+.safe-zone { position: absolute; inset: 3.5%; border: calc(1px * var(--iz)) dashed #c5fb3188; pointer-events: none; z-index: 9001; }
+.safe-zone span { position: absolute; left: 0; top: 0; transform: translateY(-100%) scale(var(--iz)); transform-origin: 0 100%;
+  font: 10px var(--mono); color: #c5fb31aa; white-space: nowrap; }
+
+.layer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; pointer-events: none; }
+.backdrop { position: absolute; inset: -4000px; background: #0b0a0acc; pointer-events: auto; }
+.backdrop.blur { backdrop-filter: blur(6px); background: #0b0a0aa6; }
+
+/* ---------- 节点 ---------- */
+.nb { position: absolute; box-sizing: border-box; pointer-events: none; }
+.nb.hit { pointer-events: auto; }
+.nb.hid { visibility: hidden; }
+.nb.hid-show { opacity: .42; outline: calc(1px * var(--iz)) dashed #9a989488; outline-offset: calc(-1px * var(--iz)); }
+.nb.vis-force { visibility: visible; opacity: 1; }
+.nb.f::before { content: ""; position: absolute; inset: 0; background: var(--f); opacity: var(--fa); border-radius: inherit; pointer-events: none; }
+.nb.ph::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: .5;
+  background: repeating-linear-gradient(135deg, #ffffff0a 0 10px, transparent 10px 20px), color-mix(in srgb, var(--f) 6%, transparent); }
+.nb.clip { overflow: hidden; }
+.nb.o { outline: calc(1px * var(--iz)) solid var(--kc); outline-offset: calc(-1px * var(--iz)); }
+.nb.o.hid-show { outline-style: dashed; }
+.k-btn { --kc: #c5fb31cc; } .k-txt { --kc: #fe1e7ccc; } .k-img { --kc: #00a6eccc; }
+.k-panel { --kc: #ffcb3eaa; } .k-dlg { --kc: #ff4848cc; } .k-misc { --kc: #9a989455; }
+
+.tx { position: absolute; left: 0; top: 50%; transform: translateY(-50%); white-space: pre; line-height: 1.08;
+  font-family: "Roboto Condensed", "Arial Narrow", "Noto Sans SC", "Microsoft YaHei UI", sans-serif; font-weight: 600;
+  pointer-events: none; letter-spacing: .01em; }
+
+/* ---------- 状态机（StateSwitch 选择后作用于整棵子树） ---------- */
+.nb.st-hover { filter: brightness(1.28); }
+.nb.st-press { filter: brightness(.78); transform: translateY(1px); }
+.nb.st-disabled { filter: grayscale(1) brightness(.7); opacity: .5; }
+.nb.st-selected { box-shadow: inset 0 0 0 calc(2px) var(--rr-accent, #c5fb31); }
+.nb.st-selected::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--rr-accent, #c5fb31); }
+
+/* ---------- 交互态（交互预览开） ---------- */
+.ix .nb.ixb { cursor: pointer; transition: filter .08s, transform .08s; }
+.ix .nb.ixb:hover { filter: brightness(1.25); }
+.ix .nb.ixb:active { transform: translateY(1px); filter: brightness(.9); }
+.ix .nb.ixb.st-disabled { cursor: not-allowed; }
+.ix .nb.ix-drag { cursor: grab; }
+.ix .nb.ix-hold { cursor: pointer; user-select: none; }
+.nb.flash { animation: flash .5s ease-out; }
+@keyframes flash { 0% { filter: brightness(1.8) drop-shadow(0 0 12px #c5fb31); } 100% { filter: none; } }
+
+.ix .nb.an-rotate { animation: an-rot 2.4s linear infinite; }
+.ix .nb.an-fade { animation: an-fade 1.6s ease-in-out infinite alternate; }
+.ix .nb.an-pulse { animation: an-pulse 1.8s ease-in-out infinite; }
+@keyframes an-rot { to { rotate: 360deg; } }
+@keyframes an-fade { from { opacity: 1; } to { opacity: .35; } }
+@keyframes an-pulse { 0%, 100% { scale: 1; } 50% { scale: 1.035; } }
+
+/* 1:1 校验测量时冻结一切变换/动画 */
+.checking .nb, .checking .nb * { animation: none !important; transform: none !important; translate: none !important; rotate: none !important; scale: none !important; transition: none !important; }
+
+/* 交互覆盖层 */
+.ixo { position: absolute; inset: 0; pointer-events: none; border-radius: inherit; }
+.ixo-fill { position: absolute; left: 0; top: 0; bottom: 0; background: var(--rr-accent, #c5fb31); opacity: .55; border-radius: inherit; }
+.ixo-thumb { position: absolute; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%;
+  background: #fff; box-shadow: 0 0 0 2px var(--rr-accent, #c5fb31), 0 2px 6px #0008; }
+.ixo-ring { position: absolute; inset: 0; border-radius: 50%;
+  background: conic-gradient(var(--rr-accent, #c5fb31) calc(var(--p) * 1turn), #ffffff1a 0);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 9px), #000 calc(100% - 8px));
+          mask: radial-gradient(farthest-side, transparent calc(100% - 9px), #000 calc(100% - 8px)); }
+.ixo-bar { position: absolute; left: 0; top: 0; bottom: 0; width: calc(var(--p) * 100%); background: var(--rr-accent, #c5fb31); opacity: .6; }
+.ixo-tag { position: absolute; left: 50%; bottom: 100%; transform: translate(-50%, -4px); white-space: nowrap;
+  font: 600 13px var(--mono); color: #14170a; background: var(--rr-accent, #c5fb31); padding: 2px 7px; border-radius: 3px; }
+.ixo-tag.warn { background: var(--amber); }
+.ixo-tag.err { background: var(--red); color: #fff; }
+.ixo-on { position: absolute; inset: 0; box-shadow: inset 0 0 0 3px var(--rr-accent, #c5fb31); background: #c5fb3122; border-radius: inherit; }
+.ixo-on::after { content: "ON"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
+  font: 700 12px var(--mono); color: #14170a; background: var(--rr-accent, #c5fb31); padding: 1px 4px; border-radius: 2px; }
+.ixo-off::after { content: "OFF"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
+  font: 700 12px var(--mono); color: #ede9e4; background: #3a3a37; padding: 1px 4px; border-radius: 2px; }
+.ixo-input { position: absolute; inset: 0; width: 100%; height: 100%; box-sizing: border-box; pointer-events: auto;
+  background: #17151499; border: 2px solid #ede9e455; color: #fff; font: 600 22px var(--sans); padding: 0 14px; outline: none; border-radius: 6px; }
+.ixo-input:focus { border-color: var(--rr-accent, #c5fb31); background: #171514cc; }
+.ixo-input.err { border-color: var(--red); }
+.ixo-err { position: absolute; left: 0; top: 100%; margin-top: 4px; font: 600 14px var(--sans); color: var(--red); white-space: nowrap; }
+.ixo-dd { position: absolute; left: 0; right: 0; top: 100%; margin-top: 4px; background: #262525; border: 1px solid #4d4c4e;
+  border-radius: 6px; box-shadow: 0 14px 36px #000c; pointer-events: auto; z-index: 50; overflow: hidden; }
+.ixo-dd div { padding: 10px 14px; font: 600 20px var(--sans); color: #ede9e4; cursor: pointer; white-space: nowrap; }
+.ixo-dd div:hover { background: #3a3a37; color: var(--rr-accent, #c5fb31); }
+.ixo-dd div.on { color: var(--rr-accent, #c5fb31); }
+.ixo-dd .est { font: 11px var(--mono); color: #9a9894; padding: 6px 14px; cursor: default; }
+.ixo-val { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); font: 600 20px var(--sans); color: #fff; white-space: nowrap; }
+.ixo-sbar { position: absolute; right: 2px; width: 6px; border-radius: 3px; background: #c5fb31aa; }
+.ixo-notify { position: absolute; inset: 0; display: block; overflow: hidden; }
+.ixo-notify > div { position: absolute; inset: 0; background: linear-gradient(90deg, transparent, #171514ee 18%, #171514ee 82%, transparent);
+  border-top: 2px solid var(--rr-accent, #c5fb31); border-bottom: 2px solid var(--rr-accent, #c5fb31);
+  transform: translateY(-110%); opacity: 0; transition: transform .35s cubic-bezier(.2,.9,.3,1.2), opacity .25s; }
+.ixo-notify.on > div { transform: none; opacity: 1; }
+.ixo-notify span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font: 700 26px var(--sans); color: #fff; white-space: nowrap; letter-spacing: .04em; }
+.ixo-notify em { font-style: normal; color: var(--rr-accent, #c5fb31); margin-right: 14px; }
+.ixo-vig { position: absolute; inset: 0; transition: opacity .3s; }
+.ixo-marker { position: absolute; left: 50%; top: 100%; transform: translate(-50%, 6px); white-space: nowrap;
+  font: 600 13px var(--mono); color: #0b0a0a; background: var(--amber); padding: 1px 6px; border-radius: 3px; }
+
+/* ---------- 世界坐标覆盖层（不在画板里，避免被裁切） ---------- */
+.ov { position: absolute; pointer-events: none; box-sizing: border-box; }
+.ov.hover { outline: calc(1px * var(--iz)) solid #fff; box-shadow: 0 0 0 calc(3px * var(--iz)) #ffffff22; }
+.ov.sel { outline: calc(2px * var(--iz)) solid var(--lime); }
+.ov.bad { outline: calc(2px * var(--iz)) solid var(--red); background: #ff484822; }
+.ov.find { outline: calc(1px * var(--iz)) dashed var(--magenta); }
+.ov .hd { position: absolute; width: calc(7px * var(--iz)); height: calc(7px * var(--iz)); background: #fff;
+  border: calc(1px * var(--iz)) solid var(--lime); transform: translate(-50%, -50%); }
+.ov .lb { position: absolute; left: 0; bottom: 100%; transform: scale(var(--iz)); transform-origin: 0 100%; margin-bottom: 0;
+  font: 600 11px var(--mono); padding: 2px 6px; white-space: nowrap; border-radius: 3px 3px 3px 0; }
+.ov.hover .lb { background: #fff; color: #0b0a0a; }
+.ov.sel .lb { background: var(--lime); color: var(--lime-ink); }
+.ov .dim { position: absolute; left: 50%; top: 100%; transform: translate(-50%, 0) scale(var(--iz)); transform-origin: 50% 0;
+  margin-top: 0; font: 600 10.5px var(--mono); padding: 1px 5px; background: var(--lime); color: var(--lime-ink); border-radius: 2px; white-space: nowrap; }
+.ov.sel.movable { pointer-events: auto; cursor: move; }

@@ -1,0 +1,37 @@
+# ROB RUN materials for cargo_charge_lab_freezer_large
+
+newmtl Vfx_RefrigeratorDoor_LOD0-1
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+# mask: textures/Vfx_Noise_09.png
+
+newmtl BaloonRefrigerator_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/BaloonRefrigerator_01_BaseMap.png
+
+newmtl Refrigerator_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/DoorSingleMetal_06_BaseMap.png
+
+newmtl Refrigerator_01_Glass
+Kd 0.0000 0.6156 0.9528
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/DoorSingleMetal_06_BaseMap.png

@@ -1,0 +1,12 @@
+{
+ "name": "compound_wall_2_MetalFence",
+ "group": "02_围墙",
+ "prefab": "Assets/Content/Generated/Plots/compound_wall_2/compound_wall_2_Runtime.prefab",
+ "nodes_parts": 70,
+ "meshes": 70,
+ "vertices": 12264,
+ "triangles": 8245,
+ "materials": 12,
+ "textures": 10,
+ "obj_bytes": 1481444
+}

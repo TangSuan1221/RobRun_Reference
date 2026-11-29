@@ -1,0 +1,82 @@
+# ROB RUN materials for outbuilding_car_lift
+
+newmtl Shelving_01_Light
+Kd 0.1373 0.1608 0.2000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalShelving_01_BaseMap.png
+
+newmtl Shelving_01_DarkBlue
+Kd 0.1373 0.1608 0.2000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalShelving_01_BaseMap.png
+
+newmtl GarageProps_01_BaseMap
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/GarageProps_01_BaseMap.png
+
+newmtl 03
+Kd 0.6588 0.6588 0.6588
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Walls.png
+
+newmtl Fence_old
+Kd 0.8962 0.8962 0.8962
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/fence_old.png
+
+newmtl MetalShelving_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalShelving_02_BaseMap.png
+
+newmtl OldTires_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/OldTires_01_BaseMap.png
+
+newmtl CarLiftPanel_01
+Kd 0.5377 0.2179 0.1902
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CarLift_01_BaseMap.png
+
+newmtl CarLift_01
+Kd 0.5377 0.2179 0.1902
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CarLift_01_BaseMap.png

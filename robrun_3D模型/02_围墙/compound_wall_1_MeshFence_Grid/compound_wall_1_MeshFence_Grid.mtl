@@ -1,0 +1,108 @@
+# ROB RUN materials for compound_wall_1_MeshFence_Grid
+
+newmtl GatesDrive
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/GatesDrive_BaseMap.png
+
+newmtl BricksWhite
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/BricksWhite_BaseMap.png
+
+newmtl CompoundWallMetalFence_03
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CompoundWallMetalFence_03_BaseMap.png
+
+newmtl ProtectionBox_Led_Green
+Kd 0.5801 1.0000 0.1961
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl ProtectionBox
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ProtectionBox_BaseMap.png
+
+newmtl ProtectionBox_Glass
+Kd 0.6604 0.6604 0.6604
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ProtectionBox_BaseMap.png
+
+newmtl DeckMetal_08_PaintedBlue
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/DeckMetal_08_Painted_BaseMap.png
+
+newmtl DeckMetal_08_Damaged_Rust
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/DeckMetal_08_Clean_var01_BaseMap.png
+
+newmtl Garbage_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Garbage_Atlas_01_BaseMap.png
+
+newmtl Garbage_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Garbage_Atlas_02_BaseMap.png
+
+newmtl DeckMetal_08_PaintedRustRed
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/DeckMetal_08_Painted_BaseMap.png
+
+newmtl Tarp_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Tarp_02_BaseMap.png

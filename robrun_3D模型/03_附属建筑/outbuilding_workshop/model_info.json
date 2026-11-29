@@ -1,0 +1,12 @@
+{
+ "name": "outbuilding_workshop",
+ "group": "03_附属建筑",
+ "prefab": "Assets/Content/Generated/Plots/outbuilding_workshop_1/outbuilding_workshop_1_Runtime.prefab",
+ "nodes_parts": 126,
+ "meshes": 126,
+ "vertices": 37070,
+ "triangles": 32087,
+ "materials": 48,
+ "textures": 41,
+ "obj_bytes": 4917366
+}

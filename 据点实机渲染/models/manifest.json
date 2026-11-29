@@ -1,0 +1,1496 @@
+{
+ "assets": [
+  {
+   "id": "Plot",
+   "root": "Plot_Runtime",
+   "file": "Plot.glb",
+   "bytes": 1547880,
+   "meshes": 1,
+   "verts": 3209,
+   "tris": 2946,
+   "skipped": 0,
+   "nodes": 32,
+   "primitives": 8,
+   "inactive_skipped": 0,
+   "materials": 8,
+   "materials_without_tex": 0,
+   "textures": 8,
+   "bbox": {
+    "min": [
+     -5.03620573509474,
+     -0.0113255125156968,
+     12.912458658025795
+    ],
+    "max": [
+     -2.5577473222193956,
+     1.1898198127746582,
+     15.396479490092132
+    ],
+    "size": [
+     2.478458412875344,
+     1.201145325290355,
+     2.484020832066337
+    ]
+   },
+   "cn": "地块地面",
+   "kind": "Plot"
+  },
+  {
+   "id": "Home0",
+   "root": "playerhousebase_00_Runtime",
+   "file": "Home0.glb",
+   "bytes": 16438960,
+   "meshes": 376,
+   "verts": 123429,
+   "tris": 105675,
+   "skipped": 1,
+   "nodes": 1952,
+   "primitives": 144,
+   "inactive_skipped": 31,
+   "materials": 144,
+   "materials_without_tex": 42,
+   "textures": 107,
+   "bbox": {
+    "min": [
+     7.462399613603196,
+     -0.5498264463608971,
+     -14.50566120748319
+    ],
+    "max": [
+     20.940054070794897,
+     5.96555193543076,
+     11.225455128256074
+    ],
+    "size": [
+     13.4776544571917,
+     6.515378381791657,
+     25.731116335739266
+    ]
+   },
+   "cn": "Trailer 拖车房",
+   "kind": "MainBuilding"
+  },
+  {
+   "id": "Home1",
+   "root": "playerhousebase_01_Runtime",
+   "file": "Home1.glb",
+   "bytes": 26991440,
+   "meshes": 867,
+   "verts": 285009,
+   "tris": 221095,
+   "skipped": 2,
+   "nodes": 5236,
+   "primitives": 208,
+   "inactive_skipped": 36,
+   "materials": 208,
+   "materials_without_tex": 40,
+   "textures": 164,
+   "bbox": {
+    "min": [
+     -41.312255859375,
+     -0.6170324978583551,
+     -27.481201171875
+    ],
+    "max": [
+     38.49609375,
+     8.62664794921875,
+     27.85205078125
+    ],
+    "size": [
+     79.808349609375,
+     9.243680447077105,
+     55.333251953125
+    ]
+   },
+   "cn": "Small House 小屋",
+   "kind": "MainBuilding"
+  },
+  {
+   "id": "Home2",
+   "root": "playerhousebase_02_Runtime",
+   "file": "Home2.glb",
+   "bytes": 26720464,
+   "meshes": 245,
+   "verts": 184881,
+   "tris": 132275,
+   "skipped": 158,
+   "nodes": 3851,
+   "primitives": 113,
+   "inactive_skipped": 844,
+   "materials": 113,
+   "materials_without_tex": 40,
+   "textures": 80,
+   "bbox": {
+    "min": [
+     -49.12494197439213,
+     -4.995527738754594,
+     -29.77560880614673
+    ],
+    "max": [
+     44.808981231543264,
+     26.577252582746997,
+     31.46254830482771
+    ],
+    "size": [
+     93.9339232059354,
+     31.57278032150159,
+     61.23815711097444
+    ]
+   },
+   "cn": "Mansion 豪宅",
+   "kind": "MainBuilding"
+  },
+  {
+   "id": "CompoundWall0",
+   "root": "compound_wall_0_Runtime",
+   "file": "CompoundWall0.glb",
+   "bytes": 323148,
+   "meshes": 85,
+   "verts": 7108,
+   "tris": 4234,
+   "skipped": 0,
+   "nodes": 731,
+   "primitives": 1,
+   "inactive_skipped": 1,
+   "materials": 1,
+   "materials_without_tex": 0,
+   "textures": 1,
+   "bbox": {
+    "min": [
+     -42.20051528172153,
+     -0.04816539811217603,
+     -26.20878179488987
+    ],
+    "max": [
+     38.16375668563311,
+     1.3132366931761075,
+     26.219398573112795
+    ],
+    "size": [
+     80.36427196735464,
+     1.3614020912882836,
+     52.428180368002664
+    ]
+   },
+   "cn": "Farm Fence 农用栅栏",
+   "kind": "CompoundWall"
+  },
+  {
+   "id": "CompoundWall1",
+   "root": "compound_wall_1_Runtime",
+   "file": "CompoundWall1.glb",
+   "bytes": 3402508,
+   "meshes": 82,
+   "verts": 32105,
+   "tris": 27904,
+   "skipped": 1,
+   "nodes": 1106,
+   "primitives": 11,
+   "inactive_skipped": 11,
+   "materials": 11,
+   "materials_without_tex": 0,
+   "textures": 9,
+   "bbox": {
+    "min": [
+     -42.275639837912635,
+     -1.0901705524249001,
+     -26.350050269050254
+    ],
+    "max": [
+     38.235068759081685,
+     2.6987844072282314,
+     26.235067516565323
+    ],
+    "size": [
+     80.51070859699432,
+     3.7889549596531316,
+     52.58511778561558
+    ]
+   },
+   "cn": "Mesh Fence 铁丝网",
+   "kind": "CompoundWall"
+  },
+  {
+   "id": "CompoundWall2",
+   "root": "compound_wall_2_Runtime",
+   "file": "CompoundWall2.glb",
+   "bytes": 1738356,
+   "meshes": 69,
+   "verts": 12240,
+   "tris": 8233,
+   "skipped": 1,
+   "nodes": 655,
+   "primitives": 11,
+   "inactive_skipped": 11,
+   "materials": 11,
+   "materials_without_tex": 0,
+   "textures": 10,
+   "bbox": {
+    "min": [
+     -42.33000037912753,
+     -3.754239785900785e-08,
+     -26.29503696512677
+    ],
+    "max": [
+     38.29503034993723,
+     3.366997003555298,
+     26.295132582453597
+    ],
+    "size": [
+     80.62503072906476,
+     3.366997041097696,
+     52.590169547580366
+    ]
+   },
+   "cn": "Metal Fence 金属栅栏",
+   "kind": "CompoundWall"
+  },
+  {
+   "id": "CompoundWall3",
+   "root": "compound_wall_3_Runtime",
+   "file": "CompoundWall3.glb",
+   "bytes": 10644804,
+   "meshes": 196,
+   "verts": 82573,
+   "tris": 55575,
+   "skipped": 1,
+   "nodes": 2978,
+   "primitives": 14,
+   "inactive_skipped": 5,
+   "materials": 14,
+   "materials_without_tex": 0,
+   "textures": 13,
+   "bbox": {
+    "min": [
+     -42.365126042468795,
+     -0.12628841400146484,
+     -26.341360628651618
+    ],
+    "max": [
+     38.351925501846864,
+     5.44195556640625,
+     26.36158829089032
+    ],
+    "size": [
+     80.71705154431567,
+     5.568243980407715,
+     52.70294891954194
+    ]
+   },
+   "cn": "Concrete Fence 混凝土墙",
+   "kind": "CompoundWall"
+  },
+  {
+   "id": "CompoundWall4",
+   "root": "compound_wall_4_Runtime",
+   "file": "CompoundWall4.glb",
+   "bytes": 323148,
+   "meshes": 85,
+   "verts": 7108,
+   "tris": 4234,
+   "skipped": 0,
+   "nodes": 731,
+   "primitives": 1,
+   "inactive_skipped": 1,
+   "materials": 1,
+   "materials_without_tex": 0,
+   "textures": 1,
+   "bbox": {
+    "min": [
+     -42.20051528172153,
+     -0.04816539811217603,
+     -26.20878179488987
+    ],
+    "max": [
+     38.16375668563311,
+     1.3132366931761075,
+     26.219398573112795
+    ],
+    "size": [
+     80.36427196735464,
+     1.3614020912882836,
+     52.428180368002664
+    ]
+   },
+   "cn": "CompoundWall4",
+   "kind": "CompoundWall"
+  },
+  {
+   "id": "CarGarage0",
+   "root": "outbuilding_car_garage_0_Runtime",
+   "file": "CarGarage0.glb",
+   "bytes": 3976608,
+   "meshes": 45,
+   "verts": 24154,
+   "tris": 18263,
+   "skipped": 1,
+   "nodes": 328,
+   "primitives": 35,
+   "inactive_skipped": 5,
+   "materials": 35,
+   "materials_without_tex": 2,
+   "textures": 30,
+   "bbox": {
+    "min": [
+     -4.561896800994873,
+     -0.10000034421682358,
+     -5.818299293518066
+    ],
+    "max": [
+     4.561895847320557,
+     5.347468376159668,
+     5.555087566375732
+    ],
+    "size": [
+     9.12379264831543,
+     5.4474687203764915,
+     11.373386859893799
+    ]
+   },
+   "cn": "Car Garage 车库",
+   "kind": "Outbuilding"
+  },
+  {
+   "id": "CarGarage1",
+   "root": "outbuilding_car_garage_1_Runtime",
+   "file": "CarGarage1.glb",
+   "bytes": 4770676,
+   "meshes": 58,
+   "verts": 30283,
+   "tris": 22315,
+   "skipped": 1,
+   "nodes": 403,
+   "primitives": 44,
+   "inactive_skipped": 5,
+   "materials": 44,
+   "materials_without_tex": 2,
+   "textures": 37,
+   "bbox": {
+    "min": [
+     -7.061897277832031,
+     -0.1000000387430191,
+     -5.818299293518066
+    ],
+    "max": [
+     7.061896324157715,
+     5.348024845123291,
+     5.555087566375732
+    ],
+    "size": [
+     14.123793601989746,
+     5.44802488386631,
+     11.373386859893799
+    ]
+   },
+   "cn": "Large Car Garage 大型车库",
+   "kind": "Outbuilding"
+  },
+  {
+   "id": "CarLift",
+   "root": "outbuilding_car_lift_Runtime",
+   "file": "CarLift.glb",
+   "bytes": 807300,
+   "meshes": 14,
+   "verts": 6511,
+   "tris": 4673,
+   "skipped": 13,
+   "nodes": 134,
+   "primitives": 7,
+   "inactive_skipped": 1,
+   "materials": 7,
+   "materials_without_tex": 0,
+   "textures": 6,
+   "bbox": {
+    "min": [
+     -5.052354397262917,
+     -0.0026487556104077613,
+     -3.6550895076909318
+    ],
+    "max": [
+     5.08416033254621,
+     3.2760615387835923,
+     3.6870497658883106
+    ],
+    "size": [
+     10.136514729809127,
+     3.278710294394,
+     7.342139273579242
+    ]
+   },
+   "cn": "Car Lift 举升机",
+   "kind": "Outbuilding"
+  },
+  {
+   "id": "CryptoFarm1",
+   "root": "outbuilding_crypto_Runtime",
+   "file": "CryptoFarm1.glb",
+   "bytes": 5429580,
+   "meshes": 288,
+   "verts": 38910,
+   "tris": 24368,
+   "skipped": 517,
+   "nodes": 1138,
+   "primitives": 30,
+   "inactive_skipped": 55,
+   "materials": 30,
+   "materials_without_tex": 212,
+   "textures": 22,
+   "bbox": {
+    "min": [
+     -5.913499944901599,
+     -0.10774605707895524,
+     -5.017071226420067
+    ],
+    "max": [
+     6.679248044967084,
+     4.541350147869732,
+     4.0401270482956235
+    ],
+    "size": [
+     12.592747989868682,
+     4.6490962049486875,
+     9.057198274715692
+    ]
+   },
+   "cn": "Crypto Farm 矿场",
+   "kind": "Outbuilding"
+  },
+  {
+   "id": "HelicopterGarage0",
+   "root": "outbuilding_helicopter_garage_Runtime",
+   "file": "HelicopterGarage0.glb",
+   "bytes": 1290172,
+   "meshes": 9,
+   "verts": 5034,
+   "tris": 4240,
+   "skipped": 0,
+   "nodes": 107,
+   "primitives": 13,
+   "inactive_skipped": 1,
+   "materials": 13,
+   "materials_without_tex": 0,
+   "textures": 13,
+   "bbox": {
+    "min": [
+     -6.569468111905574,
+     -0.29999997179427995,
+     -4.99999345882801
+    ],
+    "max": [
+     5.000027924316056,
+     1.7175350189208984,
+     4.999989644141257
+    ],
+    "size": [
+     11.56949603622163,
+     2.0175349907151783,
+     9.999983102969267
+    ]
+   },
+   "cn": "Helipad 直升机坪",
+   "kind": "Outbuilding"
+  },
+  {
+   "id": "MethLab1",
+   "root": "outbuilding_meth_Runtime",
+   "file": "MethLab1.glb",
+   "bytes": 4096684,
+   "meshes": 40,
+   "verts": 13066,
+   "tris": 9755,
+   "skipped": 1,
+   "nodes": 252,
+   "primitives": 29,
+   "inactive_skipped": 5,
+   "materials": 29,
+   "materials_without_tex": 2,
+   "textures": 26,
+   "bbox": {
+    "min": [
+     -5.01521761265613,
+     -0.10000034421682358,
+     -5.818299293518066
+    ],
+    "max": [
+     4.561895847320557,
+     5.852320409082943,
+     5.555087566375732
+    ],
+    "size": [
+     9.577113459976687,
+     5.952320753299767,
+     11.373386859893799
+    ]
+   },
+   "cn": "Chemical Laboratory 化学实验室",
+   "kind": "Outbuilding"
+  },
+  {
+   "id": "NarcoFarm1",
+   "root": "outbuilding_plantation_Runtime",
+   "file": "NarcoFarm1.glb",
+   "bytes": 11401792,
+   "meshes": 128,
+   "verts": 67722,
+   "tris": 62110,
+   "skipped": 2,
+   "nodes": 915,
+   "primitives": 74,
+   "inactive_skipped": 5,
+   "materials": 74,
+   "materials_without_tex": 1,
+   "textures": 55,
+   "bbox": {
+    "min": [
+     -13.108319282531738,
+     -4.03706086801761,
+     -10.731747780395386
+    ],
+    "max": [
+     6.013472557067871,
+     4.226490519192364,
+     7.3585486381842005
+    ],
+    "size": [
+     19.12179183959961,
+     8.263551387209974,
+     18.090296418579587
+    ]
+   },
+   "cn": "Grow Room 种植房",
+   "kind": "Outbuilding"
+  },
+  {
+   "id": "Storage1",
+   "root": "outbuilding_storage_1_Runtime",
+   "file": "Storage1.glb",
+   "bytes": 3248924,
+   "meshes": 32,
+   "verts": 12842,
+   "tris": 9164,
+   "skipped": 1,
+   "nodes": 222,
+   "primitives": 28,
+   "inactive_skipped": 5,
+   "materials": 28,
+   "materials_without_tex": 2,
+   "textures": 23,
+   "bbox": {
+    "min": [
+     -4.561893939971924,
+     -0.10000032186508179,
+     -5.918299198150635
+    ],
+    "max": [
+     4.56189489364624,
+     4.4102678298950195,
+     5.566990852355957
+    ],
+    "size": [
+     9.123788833618164,
+     4.510268151760101,
+     11.485290050506592
+    ]
+   },
+   "cn": "Warehouse 仓库",
+   "kind": "Outbuilding"
+  },
+  {
+   "id": "Workshop1",
+   "root": "outbuilding_workshop_1_Runtime",
+   "file": "Workshop1.glb",
+   "bytes": 5698064,
+   "meshes": 124,
+   "verts": 37022,
+   "tris": 32063,
+   "skipped": 1,
+   "nodes": 738,
+   "primitives": 47,
+   "inactive_skipped": 5,
+   "materials": 47,
+   "materials_without_tex": 2,
+   "textures": 41,
+   "bbox": {
+    "min": [
+     -4.561894416809082,
+     -0.10000018775463104,
+     -5.918299198150635
+    ],
+    "max": [
+     4.561894416809082,
+     4.4102678298950195,
+     5.57027006149292
+    ],
+    "size": [
+     9.123788833618164,
+     4.510268017649651,
+     11.488569259643555
+    ]
+   },
+   "cn": "Workshop 工坊",
+   "kind": "Outbuilding"
+  },
+  {
+   "id": "GardenBed",
+   "root": "Runtime_CargoChargeWorkbench_01",
+   "file": "GardenBed.glb",
+   "bytes": 2867928,
+   "meshes": 8,
+   "verts": 8273,
+   "tris": 7158,
+   "skipped": 1,
+   "nodes": 89,
+   "primitives": 15,
+   "inactive_skipped": 1,
+   "materials": 15,
+   "materials_without_tex": 1,
+   "textures": 13,
+   "bbox": {
+    "min": [
+     -2.2466702461242676,
+     -8.905213326215744e-05,
+     -2.0034800571323377
+    ],
+    "max": [
+     2.356050729751587,
+     3.5527689456939697,
+     2.13055686557689
+    ],
+    "size": [
+     4.6027209758758545,
+     3.552857997827232,
+     4.134036922709228
+    ]
+   },
+   "cn": "Grow Table 种植床",
+   "kind": "Workbench"
+  },
+  {
+   "id": "LabFreezer1",
+   "root": "Runtime_CargoChargeWorkbench_LabFreezer_Small",
+   "file": "LabFreezer1.glb",
+   "bytes": 390696,
+   "meshes": 5,
+   "verts": 759,
+   "tris": 534,
+   "skipped": 0,
+   "nodes": 32,
+   "primitives": 4,
+   "inactive_skipped": 0,
+   "materials": 4,
+   "materials_without_tex": 1,
+   "textures": 2,
+   "bbox": {
+    "min": [
+     -0.816738344045508,
+     -0.0363970585167408,
+     -0.4327100093303713
+    ],
+    "max": [
+     0.5117630958557129,
+     2.6709595181723373,
+     0.38166169077157974
+    ],
+    "size": [
+     1.328501439901221,
+     2.707356576689078,
+     0.814371700101951
+    ]
+   },
+   "cn": "Industrial Freezer 工业冷柜1",
+   "kind": "Workbench"
+  },
+  {
+   "id": "LabFreezer2",
+   "root": "Runtime_CargoChargeWorkbench_LabFreezer_Medium",
+   "file": "LabFreezer2.glb",
+   "bytes": 416804,
+   "meshes": 7,
+   "verts": 1061,
+   "tris": 721,
+   "skipped": 0,
+   "nodes": 36,
+   "primitives": 4,
+   "inactive_skipped": 0,
+   "materials": 4,
+   "materials_without_tex": 2,
+   "textures": 2,
+   "bbox": {
+    "min": [
+     -1.0577383705099703,
+     -0.0363970585167408,
+     -0.42571001004562703
+    ],
+    "max": [
+     0.7713749408721924,
+     2.670959518172405,
+     0.38266170655477544
+    ],
+    "size": [
+     1.8291133113821627,
+     2.7073565766891456,
+     0.8083717166004025
+    ]
+   },
+   "cn": "工业冷柜2",
+   "kind": "Workbench"
+  },
+  {
+   "id": "LabFreezer3",
+   "root": "Runtime_CargoChargeWorkbench_LabFreezer_Large",
+   "file": "LabFreezer3.glb",
+   "bytes": 420168,
+   "meshes": 7,
+   "verts": 1109,
+   "tris": 745,
+   "skipped": 0,
+   "nodes": 39,
+   "primitives": 4,
+   "inactive_skipped": 0,
+   "materials": 4,
+   "materials_without_tex": 2,
+   "textures": 2,
+   "bbox": {
+    "min": [
+     -1.3008787035942078,
+     -0.0363970585167408,
+     -0.42290888726711273
+    ],
+    "max": [
+     1.0050370693206787,
+     2.670959518172405,
+     0.38186169301260015
+    ],
+    "size": [
+     2.3059157729148865,
+     2.7073565766891456,
+     0.8047705802797129
+    ]
+   },
+   "cn": "工业冷柜3",
+   "kind": "Workbench"
+  },
+  {
+   "id": "Workbench2",
+   "root": "Runtime_CargoOpenWorkbenchTable_01",
+   "file": "Workbench2.glb",
+   "bytes": 2747656,
+   "meshes": 3,
+   "verts": 10189,
+   "tris": 8606,
+   "skipped": 0,
+   "nodes": 53,
+   "primitives": 7,
+   "inactive_skipped": 4,
+   "materials": 7,
+   "materials_without_tex": 0,
+   "textures": 7,
+   "bbox": {
+    "min": [
+     -1.1180001497268677,
+     0.0067808073945343494,
+     -0.4813108444213867
+    ],
+    "max": [
+     1.157713532447815,
+     2.192570447921753,
+     0.6792991161346436
+    ],
+    "size": [
+     2.2757136821746826,
+     2.1857896405272186,
+     1.1606099605560303
+    ]
+   },
+   "cn": "Cargo Workbench 开箱台",
+   "kind": "Workbench"
+  },
+  {
+   "id": "LabTable1",
+   "root": "Runtime_CargoOpenWorkbenchLabTable_01",
+   "file": "LabTable1.glb",
+   "bytes": 747336,
+   "meshes": 8,
+   "verts": 2915,
+   "tris": 2936,
+   "skipped": 0,
+   "nodes": 60,
+   "primitives": 8,
+   "inactive_skipped": 0,
+   "materials": 8,
+   "materials_without_tex": 0,
+   "textures": 7,
+   "bbox": {
+    "min": [
+     -1.377418277795584,
+     -0.0001863830693764612,
+     -0.9829196873868895
+    ],
+    "max": [
+     1.2964196050940453,
+     2.0033016204833984,
+     0.2527859537635646
+    ],
+    "size": [
+     2.673837882889629,
+     2.003488003552775,
+     1.2357056411504541
+    ]
+   },
+   "cn": "Lab Table 实验台",
+   "kind": "Workbench"
+  },
+  {
+   "id": "Workbench1",
+   "root": "Runtime_CargoExchangeWorkbench_01",
+   "file": "Workbench1.glb",
+   "bytes": 2305520,
+   "meshes": 19,
+   "verts": 9186,
+   "tris": 6995,
+   "skipped": 0,
+   "nodes": 84,
+   "primitives": 14,
+   "inactive_skipped": 0,
+   "materials": 14,
+   "materials_without_tex": 0,
+   "textures": 14,
+   "bbox": {
+    "min": [
+     -1.1227607727050781,
+     0.0,
+     -0.5074055790901184
+    ],
+    "max": [
+     1.09613037109375,
+     1.5816208124160767,
+     0.47008535265922546
+    ],
+    "size": [
+     2.218891143798828,
+     1.5816208124160767,
+     0.9774909317493439
+    ]
+   },
+   "cn": "Contraband Workbench 走私台",
+   "kind": "Workbench"
+  },
+  {
+   "id": "CargoProductionWorkbench1",
+   "root": "CargoProductionWorkbenchTable_01_Runtime",
+   "file": "CargoProductionWorkbench1.glb",
+   "bytes": 1388700,
+   "meshes": 10,
+   "verts": 6980,
+   "tris": 6895,
+   "skipped": 0,
+   "nodes": 150,
+   "primitives": 12,
+   "inactive_skipped": 0,
+   "materials": 12,
+   "materials_without_tex": 0,
+   "textures": 12,
+   "bbox": {
+    "min": [
+     -6.199870228767395,
+     -0.057013710741347756,
+     -2.267502632152406
+    ],
+    "max": [
+     1.2838723063468933,
+     4.029355092429549,
+     5.928155361799027
+    ],
+    "size": [
+     7.483742535114288,
+     4.086368803170897,
+     8.195657993951432
+    ]
+   },
+   "cn": "Chemical Reactor 合成台1",
+   "kind": "Workbench"
+  },
+  {
+   "id": "CargoProductionWorkbench2",
+   "root": "CargoProductionWorkbenchTable_02_Runtime",
+   "file": "CargoProductionWorkbench2.glb",
+   "bytes": 2475652,
+   "meshes": 10,
+   "verts": 11563,
+   "tris": 11248,
+   "skipped": 0,
+   "nodes": 199,
+   "primitives": 14,
+   "inactive_skipped": 0,
+   "materials": 14,
+   "materials_without_tex": 0,
+   "textures": 13,
+   "bbox": {
+    "min": [
+     -6.194822311401367,
+     -0.05976296002334503,
+     -2.7039468952797487
+    ],
+    "max": [
+     1.3291623891757895,
+     4.03335599452691,
+     5.894675850868225
+    ],
+    "size": [
+     7.523984700577157,
+     4.093118954550255,
+     8.598622746147974
+    ]
+   },
+   "cn": "Chemical Reactor 合成台2",
+   "kind": "Workbench"
+  },
+  {
+   "id": "CargoProductionWorkbench3",
+   "root": "CargoProductionWorkbenchTable_03_Runtime",
+   "file": "CargoProductionWorkbench3.glb",
+   "bytes": 1896700,
+   "meshes": 12,
+   "verts": 8221,
+   "tris": 7056,
+   "skipped": 0,
+   "nodes": 154,
+   "primitives": 11,
+   "inactive_skipped": 0,
+   "materials": 11,
+   "materials_without_tex": 0,
+   "textures": 11,
+   "bbox": {
+    "min": [
+     -6.2873132926143445,
+     -0.04579668175982397,
+     -2.9700378504195744
+    ],
+    "max": [
+     1.4095065472466266,
+     4.045609189470569,
+     6.044392964514888
+    ],
+    "size": [
+     7.6968198398609715,
+     4.091405871230393,
+     9.014430814934462
+    ]
+   },
+   "cn": "Chemical Reactor 合成台3",
+   "kind": "Workbench"
+  },
+  {
+   "id": "CollectionTable2",
+   "root": "Runtime_CollectionsTable_01",
+   "file": "CollectionTable2.glb",
+   "bytes": 4349764,
+   "meshes": 4,
+   "verts": 9763,
+   "tris": 8513,
+   "skipped": 0,
+   "nodes": 45,
+   "primitives": 14,
+   "inactive_skipped": 0,
+   "materials": 14,
+   "materials_without_tex": 1,
+   "textures": 8,
+   "bbox": {
+    "min": [
+     -1.5026108648646515,
+     -0.01122305728495121,
+     -0.5543024590105158
+    ],
+    "max": [
+     1.3300072040568403,
+     1.9468882083892822,
+     0.5718075916539446
+    ],
+    "size": [
+     2.8326180689214917,
+     1.9581112656742334,
+     1.1261100506644603
+    ]
+   },
+   "cn": "Collection Table 收藏台",
+   "kind": "Workbench"
+  },
+  {
+   "id": "StorageSmall",
+   "root": "Runtime_StorageSmall_01",
+   "file": "StorageSmall.glb",
+   "bytes": 374920,
+   "meshes": 2,
+   "verts": 408,
+   "tris": 410,
+   "skipped": 0,
+   "nodes": 16,
+   "primitives": 1,
+   "inactive_skipped": 0,
+   "materials": 1,
+   "materials_without_tex": 0,
+   "textures": 1,
+   "bbox": {
+    "min": [
+     -0.47499021887779236,
+     -3.059829174405409e-08,
+     5.243352338758515e-10
+    ],
+    "max": [
+     0.47501340508461,
+     0.8999992008606986,
+     0.7523022070527077
+    ],
+    "size": [
+     0.9500036239624023,
+     0.8999992314589904,
+     0.7523022065283724
+    ]
+   },
+   "cn": "Small Safe 小保险箱",
+   "kind": "Storage"
+  },
+  {
+   "id": "StorageMedium",
+   "root": "Runtime_StorageMedium_01",
+   "file": "StorageMedium.glb",
+   "bytes": 375596,
+   "meshes": 2,
+   "verts": 426,
+   "tris": 418,
+   "skipped": 0,
+   "nodes": 16,
+   "primitives": 1,
+   "inactive_skipped": 0,
+   "materials": 1,
+   "materials_without_tex": 0,
+   "textures": 1,
+   "bbox": {
+    "min": [
+     -0.47499021887779236,
+     -2.2809143322908798e-07,
+     3.918726309615856e-09
+    ],
+    "max": [
+     0.47501340508461,
+     1.4999999983709718,
+     0.7577722892165184
+    ],
+    "size": [
+     0.9500036239624023,
+     1.500000226462405,
+     0.7577722852977921
+    ]
+   },
+   "cn": "Medium Safe 中保险箱",
+   "kind": "Storage"
+  },
+  {
+   "id": "StorageBig",
+   "root": "Runtime_StorageBig_01",
+   "file": "StorageBig.glb",
+   "bytes": 375464,
+   "meshes": 2,
+   "verts": 423,
+   "tris": 416,
+   "skipped": 0,
+   "nodes": 16,
+   "primitives": 1,
+   "inactive_skipped": 0,
+   "materials": 1,
+   "materials_without_tex": 0,
+   "textures": 1,
+   "bbox": {
+    "min": [
+     -0.524992048740387,
+     -1.1404573021490895e-07,
+     3.556380855024814e-07
+    ],
+    "max": [
+     0.5250140428543091,
+     1.8200052960317379,
+     0.7608134336769581
+    ],
+    "size": [
+     1.050006091594696,
+     1.820005410077468,
+     0.7608130780388725
+    ]
+   },
+   "cn": "Large Safe 大保险箱",
+   "kind": "Storage"
+  },
+  {
+   "id": "OpenedStorageSmall",
+   "root": "Runtime_OpenedStorageSmall_01",
+   "file": "OpenedStorageSmall.glb",
+   "bytes": 23756,
+   "meshes": 2,
+   "verts": 308,
+   "tris": 215,
+   "skipped": 0,
+   "nodes": 15,
+   "primitives": 1,
+   "inactive_skipped": 0,
+   "materials": 1,
+   "materials_without_tex": 0,
+   "textures": 1,
+   "bbox": {
+    "min": [
+     -0.4750024378299713,
+     0.0,
+     0.0
+    ],
+    "max": [
+     0.4750024378299713,
+     0.9800018668174744,
+     0.7800073325634003
+    ],
+    "size": [
+     0.9500048756599426,
+     0.9800018668174744,
+     0.7800073325634003
+    ]
+   },
+   "cn": "Small Nightstand 小床头柜",
+   "kind": "Storage"
+  },
+  {
+   "id": "OpenedStorageMedium",
+   "root": "Runtime_OpenedStorageMedium_01",
+   "file": "OpenedStorageMedium.glb",
+   "bytes": 26300,
+   "meshes": 2,
+   "verts": 369,
+   "tris": 264,
+   "skipped": 0,
+   "nodes": 15,
+   "primitives": 1,
+   "inactive_skipped": 0,
+   "materials": 1,
+   "materials_without_tex": 0,
+   "textures": 1,
+   "bbox": {
+    "min": [
+     -0.47526365518569946,
+     0.0,
+     0.0
+    ],
+    "max": [
+     0.4750024378299713,
+     1.3200018405914307,
+     0.7800073027610779
+    ],
+    "size": [
+     0.9502660930156708,
+     1.3200018405914307,
+     0.7800073027610779
+    ]
+   },
+   "cn": "Medium Nightstand 中床头柜",
+   "kind": "Storage"
+  },
+  {
+   "id": "OpenedStorageBig",
+   "root": "Runtime_OpenedStorageBig_01",
+   "file": "OpenedStorageBig.glb",
+   "bytes": 26436,
+   "meshes": 2,
+   "verts": 372,
+   "tris": 268,
+   "skipped": 0,
+   "nodes": 15,
+   "primitives": 1,
+   "inactive_skipped": 0,
+   "materials": 1,
+   "materials_without_tex": 0,
+   "textures": 1,
+   "bbox": {
+    "min": [
+     -0.47500288486480713,
+     0.0,
+     0.0
+    ],
+    "max": [
+     0.4750019609928131,
+     1.660001516342163,
+     0.7800073325634003
+    ],
+    "size": [
+     0.9500048458576202,
+     1.660001516342163,
+     0.7800073325634003
+    ]
+   },
+   "cn": "Large Nightstand 大床头柜",
+   "kind": "Storage"
+  },
+  {
+   "id": "ShelvingSmall",
+   "root": "Runtime_ShelvingSmall_01",
+   "file": "ShelvingSmall.glb",
+   "bytes": 302940,
+   "meshes": 1,
+   "verts": 896,
+   "tris": 504,
+   "skipped": 0,
+   "nodes": 26,
+   "primitives": 1,
+   "inactive_skipped": 0,
+   "materials": 1,
+   "materials_without_tex": 0,
+   "textures": 1,
+   "bbox": {
+    "min": [
+     -0.5050365328788757,
+     -6.190578095304123e-08,
+     -0.3799749612808177
+    ],
+    "max": [
+     0.5050367116928101,
+     1.9962790623271136,
+     0.3799749857188583
+    ],
+    "size": [
+     1.0100732445716858,
+     1.9962791242328946,
+     0.759949946999676
+    ]
+   },
+   "cn": "Small Rack 小货架",
+   "kind": "Shelving"
+  },
+  {
+   "id": "ShelvingMedium",
+   "root": "Runtime_ShelvingMedium_01",
+   "file": "ShelvingMedium.glb",
+   "bytes": 304768,
+   "meshes": 1,
+   "verts": 944,
+   "tris": 528,
+   "skipped": 0,
+   "nodes": 26,
+   "primitives": 1,
+   "inactive_skipped": 0,
+   "materials": 1,
+   "materials_without_tex": 0,
+   "textures": 1,
+   "bbox": {
+    "min": [
+     -0.7623864412307739,
+     -6.190578095304123e-08,
+     -0.3799749612808177
+    ],
+    "max": [
+     0.7623864412307739,
+     1.9962790623271136,
+     0.3799749857188583
+    ],
+    "size": [
+     1.5247728824615479,
+     1.9962791242328946,
+     0.759949946999676
+    ]
+   },
+   "cn": "Medium Rack 中货架",
+   "kind": "Shelving"
+  },
+  {
+   "id": "ShelvingBig",
+   "root": "Runtime_ShelvingBig_01",
+   "file": "ShelvingBig.glb",
+   "bytes": 306584,
+   "meshes": 1,
+   "verts": 992,
+   "tris": 552,
+   "skipped": 0,
+   "nodes": 26,
+   "primitives": 1,
+   "inactive_skipped": 0,
+   "materials": 1,
+   "materials_without_tex": 0,
+   "textures": 1,
+   "bbox": {
+    "min": [
+     -1.0050365924835205,
+     -1.6609233071784254e-08,
+     -0.37997496128082237
+    ],
+    "max": [
+     1.0050365924835205,
+     1.9962790176266363,
+     0.37997496783751394
+    ],
+    "size": [
+     2.010073184967041,
+     1.9962790342358694,
+     0.7599499291183363
+    ]
+   },
+   "cn": "Large Rack 大货架",
+   "kind": "Shelving"
+  },
+  {
+   "id": "ClosedShelvingSmall",
+   "root": "Runtime_ClosedShelvingSmall_01",
+   "file": "ClosedShelvingSmall.glb",
+   "bytes": 331180,
+   "meshes": 2,
+   "verts": 1585,
+   "tris": 1022,
+   "skipped": 0,
+   "nodes": 26,
+   "primitives": 1,
+   "inactive_skipped": 0,
+   "materials": 1,
+   "materials_without_tex": 0,
+   "textures": 1,
+   "bbox": {
+    "min": [
+     -0.5,
+     0.0,
+     -0.3864465355873108
+    ],
+    "max": [
+     0.5,
+     1.9499999284744263,
+     0.3864465355873108
+    ],
+    "size": [
+     1.0,
+     1.9499999284744263,
+     0.7728930711746216
+    ]
+   },
+   "cn": "Small Security Cabinet 小安保柜",
+   "kind": "Shelving"
+  },
+  {
+   "id": "ClosedShelvingMedium",
+   "root": "Runtime_ClosedShelvingMedium_01",
+   "file": "ClosedShelvingMedium.glb",
+   "bytes": 332780,
+   "meshes": 2,
+   "verts": 1625,
+   "tris": 1046,
+   "skipped": 0,
+   "nodes": 26,
+   "primitives": 1,
+   "inactive_skipped": 0,
+   "materials": 1,
+   "materials_without_tex": 0,
+   "textures": 1,
+   "bbox": {
+    "min": [
+     -0.7555102109909058,
+     0.0,
+     -0.3864465355873108
+    ],
+    "max": [
+     0.7555102109909058,
+     1.9499999284744263,
+     0.3864465355873108
+    ],
+    "size": [
+     1.5110204219818115,
+     1.9499999284744263,
+     0.7728930711746216
+    ]
+   },
+   "cn": "Medium Security Cabinet 中安保柜",
+   "kind": "Shelving"
+  },
+  {
+   "id": "ClosedShelvingBig",
+   "root": "Runtime_ClosedShelvingBig_01",
+   "file": "ClosedShelvingBig.glb",
+   "bytes": 334336,
+   "meshes": 2,
+   "verts": 1665,
+   "tris": 1070,
+   "skipped": 0,
+   "nodes": 26,
+   "primitives": 1,
+   "inactive_skipped": 0,
+   "materials": 1,
+   "materials_without_tex": 0,
+   "textures": 1,
+   "bbox": {
+    "min": [
+     -1.000036597251892,
+     0.0,
+     -0.3864465355873108
+    ],
+    "max": [
+     1.000036597251892,
+     1.9499999284744263,
+     0.3864465355873108
+    ],
+    "size": [
+     2.000073194503784,
+     1.9499999284744263,
+     0.7728930711746216
+    ]
+   },
+   "cn": "Large Security Cabinet 大安保柜",
+   "kind": "Shelving"
+  },
+  {
+   "id": "FirstAidCabinet0",
+   "root": "Runtime_FirstAidCabinet_01",
+   "file": "FirstAidCabinet0.glb",
+   "bytes": 75188,
+   "meshes": 2,
+   "verts": 543,
+   "tris": 388,
+   "skipped": 0,
+   "nodes": 13,
+   "primitives": 2,
+   "inactive_skipped": 0,
+   "materials": 2,
+   "materials_without_tex": 0,
+   "textures": 2,
+   "bbox": {
+    "min": [
+     -0.18712575733661652,
+     -0.2495945692062378,
+     -0.013822302222251892
+    ],
+    "max": [
+     0.18712571263313293,
+     0.24959447979927063,
+     0.15334452968090773
+    ],
+    "size": [
+     0.37425146996974945,
+     0.4991890490055084,
+     0.16716683190315962
+    ]
+   },
+   "cn": "First Aid Cabinet 急救柜",
+   "kind": "Furniture"
+  }
+ ],
+ "tex_ok": 164,
+ "tex_fail": 0,
+ "source": "ROB RUN Addressables (Steam) -> UnityPy -> GLB",
+ "seed_bundles": [
+  "location-settlement-data_assets_all.bundle",
+  "shared-environment-plot_assets_all.bundle"
+ ],
+ "dependency_bundles": [
+  "979ebaa5a17ed2834a47fa1373510580_monoscripts.bundle",
+  "979ebaa5a17ed2834a47fa1373510580_unitybuiltinassets.bundle",
+  "character-mask-20_assets_all.bundle",
+  "environment-materiallibrary-legacy_assets_all.bundle",
+  "environment-props-legacy_assets_all.bundle",
+  "equipement_assets_vfx.bundle",
+  "scriptableobjects_assets_all.bundle",
+  "shared-environment-common_assets_all.bundle",
+  "shared-environment-desert_assets_all.bundle",
+  "shared-environment-props_assets_all.bundle",
+  "shared-global_assets_all.bundle",
+  "weapon-lmg_assets_all.bundle",
+  "wwisedata_scriptableobject_assets_all.bundle"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "cargo_exchange_workbench",
+ "group": "07_工作台",
+ "prefab": "Assets/Content/Generated/CargoExchangeWorkbenchView/Runtime_CargoExchangeWorkbench_01.prefab",
+ "nodes_parts": 19,
+ "meshes": 19,
+ "vertices": 9186,
+ "triangles": 6995,
+ "materials": 14,
+ "textures": 12,
+ "obj_bytes": 1114239
+}

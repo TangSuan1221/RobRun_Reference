@@ -1,0 +1,12 @@
+{
+ "name": "shelving_medium",
+ "group": "06_货架",
+ "prefab": "Assets/Content/Generated/ShelvingEntityView/Runtime_ShelvingMedium_01.prefab",
+ "nodes_parts": 1,
+ "meshes": 1,
+ "vertices": 944,
+ "triangles": 528,
+ "materials": 1,
+ "textures": 1,
+ "obj_bytes": 100605
+}

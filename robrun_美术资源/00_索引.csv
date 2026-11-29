@@ -1,0 +1,109 @@
+﻿分类,文件名,内容id,中文名,英文名,类型,字节,来源URL
+01_主屋,home_1.webp,home_1,"Trailer 拖车房（初始）","Trailer","Structure",37532,https://robrun.info/shared/items/home_1.webp
+01_主屋,home_2.webp,home_2,"Small House 小屋","Small House","Structure",40252,https://robrun.info/shared/items/home_2.webp
+01_主屋,home_3.webp,home_3,"Mansion 豪宅","Mansion","Structure",46394,https://robrun.info/shared/items/home_3.webp
+02_围墙,wall_1.webp,wall_1,"Farm Fence 农用栅栏","Farm Fence","Structure",33876,https://robrun.info/shared/items/wall_1.webp
+02_围墙,wall_2.webp,wall_2,"Mesh Fence 铁丝网","Mesh Fence","Structure",38996,https://robrun.info/shared/items/wall_2.webp
+02_围墙,wall_3.webp,wall_3,"Metal Fence 金属栅栏","Metal Fence","Structure",37776,https://robrun.info/shared/items/wall_3.webp
+02_围墙,wall_4.webp,wall_4,"Concrete Fence 混凝土墙","Concrete Fence","Structure",45010,https://robrun.info/shared/items/wall_4.webp
+03_附属建筑,car_garage_1.webp,car_garage_1,"Car Garage 车库","Car Garage","Structure",36520,https://robrun.info/shared/items/car_garage_1.webp
+03_附属建筑,car_garage_2.webp,car_garage_2,"Large Car Garage 大型车库","Large Car Garage","Structure",43784,https://robrun.info/shared/items/car_garage_2.webp
+03_附属建筑,car_lift_1.webp,car_lift_1,"Car Lift 举升机","Car Lift","Structure",34740,https://robrun.info/shared/items/car_lift_1.webp
+03_附属建筑,crypto_farm_1.webp,crypto_farm_1,"矿场 Crypto Farm","crypto_farm_1","Structure",11028,https://robrun.info/shared/items/crypto_farm_1.webp
+03_附属建筑,helicopter_garage_1.webp,helicopter_garage_1,"Helipad 直升机坪","Helipad","Structure",39520,https://robrun.info/shared/items/helicopter_garage_1.webp
+03_附属建筑,meth_lab_1.webp,meth_lab_1,"Chemical Laboratory 化学实验室","Chemical Laboratory","Structure",36918,https://robrun.info/shared/items/meth_lab_1.webp
+03_附属建筑,narco_farm_1.webp,narco_farm_1,"Grow Room 种植房","Grow Room","Structure",36376,https://robrun.info/shared/items/narco_farm_1.webp
+03_附属建筑,storage_building_1.webp,storage_building_1,"Warehouse 仓库","Warehouse","Structure",41380,https://robrun.info/shared/items/storage_building_1.webp
+03_附属建筑,workshop_building_1.webp,workshop_building_1,"Workshop 工坊","Workshop","Structure",47962,https://robrun.info/shared/items/workshop_building_1.webp
+04_储物,storage_1.webp,storage_1,"Small Safe 小保险箱","Small Safe","Furniture",34120,https://robrun.info/shared/items/storage_1.webp
+04_储物,storage_2.webp,storage_2,"Medium Safe 中保险箱","Medium Safe","Furniture",36274,https://robrun.info/shared/items/storage_2.webp
+04_储物,storage_3.webp,storage_3,"Large Safe 大保险箱","Large Safe","Furniture",38152,https://robrun.info/shared/items/storage_3.webp
+04_储物,storage_4.webp,storage_4,"Small Nightstand 小床头柜","Small Nightstand","Furniture",30158,https://robrun.info/shared/items/storage_4.webp
+04_储物,storage_5.webp,storage_5,"Medium Nightstand 中床头柜","Medium Nightstand","Furniture",36876,https://robrun.info/shared/items/storage_5.webp
+04_储物,storage_6.webp,storage_6,"Large Nightstand 大床头柜","Large Nightstand","Furniture",36504,https://robrun.info/shared/items/storage_6.webp
+05_货架,shelving_1.webp,shelving_1,"Small Rack 小货架","Small Rack","Furniture",39062,https://robrun.info/shared/items/shelving_1.webp
+05_货架,shelving_2.webp,shelving_2,"Medium Rack 中货架","Medium Rack","Furniture",36560,https://robrun.info/shared/items/shelving_2.webp
+05_货架,shelving_3.webp,shelving_3,"Large Rack 大货架","Large Rack","Furniture",36334,https://robrun.info/shared/items/shelving_3.webp
+05_货架,shelving_4.webp,shelving_4,"Small Security Cabinet 小安保柜","Small Security Cabinet","Furniture",35898,https://robrun.info/shared/items/shelving_4.webp
+05_货架,shelving_5.webp,shelving_5,"Medium Security Cabinet 中安保柜","Medium Security Cabinet","Furniture",36238,https://robrun.info/shared/items/shelving_5.webp
+05_货架,shelving_6.webp,shelving_6,"Large Security Cabinet 大安保柜","Large Security Cabinet","Furniture",36570,https://robrun.info/shared/items/shelving_6.webp
+06_工作台,cargo_charge_workbench_garden_bed.webp,cargo_charge_workbench_garden_bed,"Grow Table 种植床","Grow Table","Furniture",41626,https://robrun.info/shared/items/cargo_charge_workbench_garden_bed.webp
+06_工作台,cargo_charge_workbench_lab_freezer_1.webp,cargo_charge_workbench_lab_freezer_1,"Industrial Freezer 工业冷柜1","Industrial Freezer","Furniture",30882,https://robrun.info/shared/items/cargo_charge_workbench_lab_freezer_1.webp
+06_工作台,cargo_charge_workbench_lab_freezer_2.webp,cargo_charge_workbench_lab_freezer_2,"工业冷柜2","Industrial Freezer","Furniture",33876,https://robrun.info/shared/items/cargo_charge_workbench_lab_freezer_2.webp
+06_工作台,cargo_charge_workbench_lab_freezer_3.webp,cargo_charge_workbench_lab_freezer_3,"工业冷柜3","Industrial Freezer","Furniture",33876,https://robrun.info/shared/items/cargo_charge_workbench_lab_freezer_3.webp
+06_工作台,cargo_exchange_workbench_1.webp,cargo_exchange_workbench_1,"Contraband Workbench 走私台","Contraband Workbench","Furniture",37182,https://robrun.info/shared/items/cargo_exchange_workbench_1.webp
+06_工作台,cargo_production_workbench_1.webp,cargo_production_workbench_1,"Chemical Reactor 合成台1","Chemical Reactor","Furniture",35974,https://robrun.info/shared/items/cargo_production_workbench_1.webp
+06_工作台,cargo_production_workbench_2.webp,cargo_production_workbench_2,"Chemical Reactor 合成台2","Chemical Reactor","Furniture",35170,https://robrun.info/shared/items/cargo_production_workbench_2.webp
+06_工作台,cargo_production_workbench_3.webp,cargo_production_workbench_3,"Chemical Reactor 合成台3","Chemical Reactor","Furniture",35632,https://robrun.info/shared/items/cargo_production_workbench_3.webp
+06_工作台,cargo_workbench_1.webp,cargo_workbench_1,"Cargo Workbench 开箱台","Cargo Workbench","Furniture",38564,https://robrun.info/shared/items/cargo_workbench_1.webp
+06_工作台,cargo_workbench_lab_table_1.webp,cargo_workbench_lab_table_1,"Lab Table 实验台","Lab Table","Furniture",36666,https://robrun.info/shared/items/cargo_workbench_lab_table_1.webp
+06_工作台,collection_table.webp,collection_table,"Collection Table 收藏台","Collection Table","Furniture",36522,https://robrun.info/shared/items/collection_table.webp
+06_工作台,crypto_workbench_1.webp,crypto_workbench_1,"Crypto Workbench 矿机","crypto_workbench_1","Furniture",11028,https://robrun.info/shared/items/crypto_workbench_1.webp
+06_工作台,first_aid_cabinet_1.webp,first_aid_cabinet_1,"First Aid Cabinet 急救柜","First Aid Cabinet","Furniture",38348,https://robrun.info/shared/items/first_aid_cabinet_1.webp
+07_工作台升级件,broken_video_card.webp,broken_video_card,"Broken Video Card 损坏显卡","broken_video_card","Video card",11028,https://robrun.info/shared/items/broken_video_card.webp
+07_工作台升级件,cargo_charge_workbench_upgrade_evaporator_1.webp,cargo_charge_workbench_upgrade_evaporator_1,"Improved Evaporator 改良蒸发器","Improved Evaporator","Freezer upgrade",27536,https://robrun.info/shared/items/cargo_charge_workbench_upgrade_evaporator_1.webp
+07_工作台升级件,cargo_charge_workbench_upgrade_refrigerant_1.webp,cargo_charge_workbench_upgrade_refrigerant_1,"Quality Refrigerant 优质制冷剂","Quality Refrigerant","Freezer upgrade",20660,https://robrun.info/shared/items/cargo_charge_workbench_upgrade_refrigerant_1.webp
+07_工作台升级件,cargo_exchange_workbench_additional_double_slot_upgrade.webp,cargo_exchange_workbench_additional_double_slot_upgrade,"Tool Box 工具箱(双槽)","Tool Box","Cargo Workbench upgrade",35398,https://robrun.info/shared/items/cargo_exchange_workbench_additional_double_slot_upgrade.webp
+07_工作台升级件,cargo_exchange_workbench_additional_slot_upgrade.webp,cargo_exchange_workbench_additional_slot_upgrade,"Tool Box 工具箱","Tool Box","Cargo Workbench upgrade",35398,https://robrun.info/shared/items/cargo_exchange_workbench_additional_slot_upgrade.webp
+07_工作台升级件,cargo_exchange_workbench_speedup_upgrade_1.webp,cargo_exchange_workbench_speedup_upgrade_1,"Label Printer 标签打印机1","Label Printer","Cargo Workbench upgrade",28408,https://robrun.info/shared/items/cargo_exchange_workbench_speedup_upgrade_1.webp
+07_工作台升级件,cargo_exchange_workbench_speedup_upgrade_2.webp,cargo_exchange_workbench_speedup_upgrade_2,"标签打印机2","Label Printer","Cargo Workbench upgrade",28408,https://robrun.info/shared/items/cargo_exchange_workbench_speedup_upgrade_2.webp
+07_工作台升级件,cargo_open_workbench_upgrade_additional_slot_2.webp,cargo_open_workbench_upgrade_additional_slot_2,"Laboratory Scales 实验天平","Laboratory Scales","Cargo Workbench upgrade",18316,https://robrun.info/shared/items/cargo_open_workbench_upgrade_additional_slot_2.webp
+07_工作台升级件,cargo_production_workbench_upgrade_converter_1.webp,cargo_production_workbench_upgrade_converter_1,"Chemical Converter 化学转换器","Chemical Converter","Production upgrade",21462,https://robrun.info/shared/items/cargo_production_workbench_upgrade_converter_1.webp
+07_工作台升级件,cargo_production_workbench_upgrade_engine_1.webp,cargo_production_workbench_upgrade_engine_1,"Industrial Engine 工业引擎","Industrial Engine","Production upgrade",28144,https://robrun.info/shared/items/cargo_production_workbench_upgrade_engine_1.webp
+07_工作台升级件,cargo_production_workbench_upgrade_thermometer_1.webp,cargo_production_workbench_upgrade_thermometer_1,"Industrial Thermometer 工业温度计","Industrial Thermometer","Production upgrade",25066,https://robrun.info/shared/items/cargo_production_workbench_upgrade_thermometer_1.webp
+07_工作台升级件,cargo_workbench_circular_saw_1.webp,cargo_workbench_circular_saw_1,"Cargo Saw 圆锯","Cargo Saw","Cargo Workbench upgrade",27126,https://robrun.info/shared/items/cargo_workbench_circular_saw_1.webp
+07_工作台升级件,cargo_workbench_plasma_cutter_1.webp,cargo_workbench_plasma_cutter_1,"Plasma Cargo Cutter 等离子切割机","Plasma Cargo Cutter","Cargo Workbench upgrade",14402,https://robrun.info/shared/items/cargo_workbench_plasma_cutter_1.webp
+07_工作台升级件,cargo_workbench_slot_1.webp,cargo_workbench_slot_1,"Bench Vise 台钳","Bench Vise","Cargo Workbench upgrade",31366,https://robrun.info/shared/items/cargo_workbench_slot_1.webp
+07_工作台升级件,cargo_workbench_toolbox_1.webp,cargo_workbench_toolbox_1,"Locksmith Tools 开锁工具组","Locksmith Tools","Cargo Workbench upgrade",34304,https://robrun.info/shared/items/cargo_workbench_toolbox_1.webp
+07_工作台升级件,collection_upgrade_1.webp,collection_upgrade_1,"Additional Collection 收藏升级1","Additional Collection","Collection upgrade",24342,https://robrun.info/shared/items/collection_upgrade_1.webp
+07_工作台升级件,collection_upgrade_2.webp,collection_upgrade_2,"Special Collection 收藏升级2","Special Collection","Collection upgrade",21218,https://robrun.info/shared/items/collection_upgrade_2.webp
+07_工作台升级件,collection_upgrade_3.webp,collection_upgrade_3,"Unique Collection 收藏升级3","Unique Collection","Collection upgrade",23210,https://robrun.info/shared/items/collection_upgrade_3.webp
+07_工作台升级件,crypto_workbench_cooling_upgrade.webp,crypto_workbench_cooling_upgrade,"矿机散热升级","crypto_workbench_cooling_upgrade","Crypto farm upgrade",11028,https://robrun.info/shared/items/crypto_workbench_cooling_upgrade.webp
+07_工作台升级件,crypto_workbench_speedup_upgrade.webp,crypto_workbench_speedup_upgrade,"矿机加速升级","crypto_workbench_speedup_upgrade","Crypto farm upgrade",11028,https://robrun.info/shared/items/crypto_workbench_speedup_upgrade.webp
+07_工作台升级件,fan_1.webp,fan_1,"Fan 风扇","Fan","Freezer upgrade",25562,https://robrun.info/shared/items/fan_1.webp
+07_工作台升级件,graphics_card_1.webp,graphics_card_1,"Graphics Card 显卡1","graphics_card_1","Video card",19650,https://robrun.info/shared/items/graphics_card_1.webp
+07_工作台升级件,graphics_card_2.webp,graphics_card_2,"显卡2","graphics_card_2","Video card",25554,https://robrun.info/shared/items/graphics_card_2.webp
+07_工作台升级件,money_workbench_speedup_1.webp,money_workbench_speedup_1,"Banknote Counter 点钞机1","Banknote Counter","Laundering upgrade",32822,https://robrun.info/shared/items/money_workbench_speedup_1.webp
+07_工作台升级件,money_workbench_speedup_2.webp,money_workbench_speedup_2,"点钞机2","Banknote Counter","Laundering upgrade",37730,https://robrun.info/shared/items/money_workbench_speedup_2.webp
+07_工作台升级件,money_workbench_speedup_3.webp,money_workbench_speedup_3,"点钞机3","Banknote Counter","Laundering upgrade",41082,https://robrun.info/shared/items/money_workbench_speedup_3.webp
+07_工作台升级件,uv_lamp_3.webp,uv_lamp_3,"UV Lamp 紫外灯","UV Lamp","Freezer upgrade",45076,https://robrun.info/shared/items/uv_lamp_3.webp
+07_工作台升级件,video_card_1.webp,video_card_1,"Video Card 显卡","video_card_1","Video card",18278,https://robrun.info/shared/items/video_card_1.webp
+07_工作台升级件,water_pump_2.webp,water_pump_2,"Water Pump 水泵","Water Pump","Freezer upgrade",31306,https://robrun.info/shared/items/water_pump_2.webp
+08_防御系统,clan_alarm_1.webp,clan_alarm_1,"Clan Alarm 帮派警报","Alarm System","Special plot module",18020,https://robrun.info/shared/items/clan_alarm_1.webp
+08_防御系统,decoder_1.webp,decoder_1,"Decoder 解码器-普通","Decoder","Raid",14230,https://robrun.info/shared/items/decoder_1.webp
+08_防御系统,decoder_2.webp,decoder_2,"解码器-史诗","Decoder","Raid",18046,https://robrun.info/shared/items/decoder_2.webp
+08_防御系统,decoder_3.webp,decoder_3,"解码器-传奇","Decoder","Raid",25832,https://robrun.info/shared/items/decoder_3.webp
+08_防御系统,defense_module_1.webp,defense_module_1,"Defense Module 防御模块-普通","Electronic Fuse","Raid",14788,https://robrun.info/shared/items/defense_module_1.webp
+08_防御系统,defense_module_2.webp,defense_module_2,"防御模块-史诗","Electronic Fuse","Raid",14788,https://robrun.info/shared/items/defense_module_2.webp
+08_防御系统,defense_module_3.webp,defense_module_3,"Electronic Fuse 防御模块-传奇","Electronic Fuse","Raid",14788,https://robrun.info/shared/items/defense_module_3.webp
+08_防御系统,location_alarm_1.webp,location_alarm_1,"Location Alarm 区域警报","Alarm System","Special plot module",17972,https://robrun.info/shared/items/location_alarm_1.webp
+08_防御系统,personal_alarm_1.webp,personal_alarm_1,"Personal Alarm 个人警报","Alarm System","Special plot module",17228,https://robrun.info/shared/items/personal_alarm_1.webp
+09_产权与钥匙,plot_sale_2.webp,plot_sale_2,"地块产权2","Land Plot Title","Plot document",34902,https://robrun.info/shared/items/plot_sale_2.webp
+09_产权与钥匙,plot_sale_3.webp,plot_sale_3,"地块产权3","Land Plot Title","Plot document",35834,https://robrun.info/shared/items/plot_sale_3.webp
+09_产权与钥匙,settlement_sale_2.webp,settlement_sale_2,"聚落产权2","Settlement Title","Plot document",44730,https://robrun.info/shared/items/settlement_sale_2.webp
+09_产权与钥匙,settlement_sale_3.webp,settlement_sale_3,"聚落产权3","Settlement Title","Plot document",48478,https://robrun.info/shared/items/settlement_sale_3.webp
+10_聚落地标,block_station.png,block_station,"Abandoned Checkpoint 废弃检查站（整图被检查站包围）","block_station","Realm landmark",953,https://robrun.info/shared/realm/block_station.png
+10_聚落地标,defense_points.png,defense_points,"Bunker 地堡（建筑 +3 防御点）","defense_points","Realm landmark",712,https://robrun.info/shared/realm/defense_points.png
+10_聚落地标,equipment_discount_1.png,equipment_discount_1,"Gear Factory 装备厂（装备 −10%）","equipment_discount_1","Realm landmark",1170,https://robrun.info/shared/realm/equipment_discount_1.png
+10_聚落地标,farm_1.png,farm_1,"Reservoir 蓄水池（菜床额外收成 +50%）","farm_1","Realm landmark",1181,https://robrun.info/shared/realm/farm_1.png
+10_聚落地标,improved_alcohol_cargo_exchange.png,improved_alcohol_cargo_exchange,"Black Market 黑市（违禁货重打包更赚）","improved_alcohol_cargo_exchange","Realm landmark",1052,https://robrun.info/shared/realm/improved_alcohol_cargo_exchange.png
+10_聚落地标,lab_1.png,lab_1,"Laboratory 实验室（烹饪全链 −20%）","lab_1","Realm landmark",2001,https://robrun.info/shared/realm/lab_1.png
+10_聚落地标,weapon_discount_1.png,weapon_discount_1,"Arms Factory 兵工厂（武器 −15%）","weapon_discount_1","Realm landmark",737,https://robrun.info/shared/realm/weapon_discount_1.png
+11_世界地图原图/城镇建筑,Bank.webp,Bank,"银行 Bank","Bank","City building",5040,https://robrun.info/map/assets/buildings/Bank.webp
+11_世界地图原图/城镇建筑,Barter.webp,Barter,"交易点 Barter","Barter","City building",1328,https://robrun.info/map/assets/buildings/Barter.webp
+11_世界地图原图/城镇建筑,Cafe.webp,Cafe,"咖啡馆 Cafe","Cafe","City building",2412,https://robrun.info/map/assets/buildings/Cafe.webp
+11_世界地图原图/城镇建筑,Cottage.webp,Cottage,"小屋 Cottage","Cottage","City building",1426,https://robrun.info/map/assets/buildings/Cottage.webp
+11_世界地图原图/城镇建筑,ElectronicStore.webp,ElectronicStore,"电子店 Electronic Store","ElectronicStore","City building",1508,https://robrun.info/map/assets/buildings/ElectronicStore.webp
+11_世界地图原图/城镇建筑,EquipmentStore.webp,EquipmentStore,"装备店 Equipment Store","EquipmentStore","City building",1888,https://robrun.info/map/assets/buildings/EquipmentStore.webp
+11_世界地图原图/城镇建筑,Gas.webp,Gas,"加油站 Gas Station","Gas","City building",1066,https://robrun.info/map/assets/buildings/Gas.webp
+11_世界地图原图/城镇建筑,Hotel.webp,Hotel,"酒店 Hotel","Hotel","City building",4796,https://robrun.info/map/assets/buildings/Hotel.webp
+11_世界地图原图/城镇建筑,Jewelry.webp,Jewelry,"珠宝店 Jewelry","Jewelry","City building",2652,https://robrun.info/map/assets/buildings/Jewelry.webp
+11_世界地图原图/城镇建筑,Minishop.webp,Minishop,"便利店 Mini Shop","Minishop","City building",2206,https://robrun.info/map/assets/buildings/Minishop.webp
+11_世界地图原图/城镇建筑,Museum.webp,Museum,"博物馆 Museum","Museum","City building",4820,https://robrun.info/map/assets/buildings/Museum.webp
+11_世界地图原图/城镇建筑,Pharmacy.webp,Pharmacy,"药店 Pharmacy","Pharmacy","City building",1442,https://robrun.info/map/assets/buildings/Pharmacy.webp
+11_世界地图原图/城镇建筑,Police.webp,Police,"警察局 Police","Police","City building",5484,https://robrun.info/map/assets/buildings/Police.webp
+11_世界地图原图/城镇建筑,SmallHotel.webp,SmallHotel,"小旅馆 Small Hotel","SmallHotel","City building",1562,https://robrun.info/map/assets/buildings/SmallHotel.webp
+11_世界地图原图/城镇建筑,StripClub.webp,StripClub,"脱衣舞俱乐部 Strip Club","StripClub","City building",2448,https://robrun.info/map/assets/buildings/StripClub.webp
+11_世界地图原图/城镇建筑,WeaponStore.webp,WeaponStore,"武器店 Weapon Store","WeaponStore","City building",1422,https://robrun.info/map/assets/buildings/WeaponStore.webp
+11_世界地图原图,city-map-original.png,city-map-original,"城市地图原图（美术参考）","City map","Map",210258,https://robrun.info/map/assets/city-map-original.png
+11_世界地图原图,hub-floorplan.png,hub-floorplan,"Hub 平面图","Hub floorplan","Map",13075,https://robrun.info/map/assets/hub-floorplan.png

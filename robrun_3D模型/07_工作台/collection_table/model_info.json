@@ -1,0 +1,12 @@
+{
+ "name": "collection_table",
+ "group": "07_工作台",
+ "prefab": "Assets/Content/Generated/CollectionTableView/Runtime_CollectionsTable_01.prefab",
+ "nodes_parts": 4,
+ "meshes": 4,
+ "vertices": 9763,
+ "triangles": 8513,
+ "materials": 9,
+ "textures": 5,
+ "obj_bytes": 1235094
+}

@@ -1,0 +1,432 @@
+# ROB RUN materials for outbuilding_workshop
+
+newmtl MetalShelving_01
+Kd 0.9000 0.8710 0.8544
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalShelving_01_BaseMap.png
+
+newmtl Ventilation_05_Rust
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Ventilation_05_BaseMap.png
+
+newmtl Shelving_01_Dark
+Kd 0.4500 0.2602 0.2039
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalShelving_01_BaseMap.png
+
+newmtl ElectricalDangerSigns_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ElectricalDangerSigns_01_BaseMap.png
+
+newmtl WorkplaceTrim_01
+Kd 0.9000 0.9000 0.9000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WorkplaceTrim_01_BaseMap.png
+
+newmtl GarageGate_01
+Kd 0.8500 0.8500 0.8500
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/GarageGate_01_BaseMap.png
+
+newmtl Plywood_02_Dusting_Garage
+Kd 0.9245 0.9245 0.9245
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Plywood_06_BaseMap.png
+
+newmtl ConcreteBlock_01_Blended_01
+Kd 0.3968 0.5970 0.8000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ConcreteBlock_01_BaseMap.png
+
+newmtl WallSiding_01_Yellow
+Kd 1.0000 0.8824 0.6471
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WallSiding_01_BaseMap.png
+
+newmtl MetalSheets_03_Clean
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalSheets_01_BaseMap.png
+
+newmtl RepairHangarDuct_01_Dark
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Ventilation_03_BaseMap.png
+
+newmtl WallSiding_01_Workshop
+Kd 0.8510 0.3843 0.3889
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WallSiding_01_BaseMap.png
+
+newmtl Shelving_01_Red
+Kd 0.1362 0.1617 0.2000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalShelving_01_BaseMap.png
+
+newmtl HouseSand_01
+Kd 0.8510 0.7444 0.5616
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Sand_01_BaseColor.png
+
+newmtl GlassWindow_Plot_02
+Kd 0.3098 0.3098 0.3098
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Bump -bm 1.000000 textures/Vfx_Noise_Normal.png
+
+newmtl MetalSheets_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalSheets_01_BaseMap.png
+
+newmtl GarageConcrete_01
+Kd 0.7830 0.7830 0.7830
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PrisonConcreteTile_01_BaseMap.png
+
+newmtl Hangar_01_Posters
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Hangar_01_Posters_BaseMap.png
+
+newmtl Hangar_01_FloorDecals
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Hangar_01_FloorDecal_BaseMap.png
+
+newmtl PrisonLamp_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PrisonLamp_02_BaseMap.png
+
+newmtl Table_Props_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Table_Props_01_BaseMap.png
+
+newmtl ConstructionHelmet_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ConstructionHelmet_01_BaseMap.png
+
+newmtl Table_Props_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Table_Props_02_BaseMap.png
+
+newmtl ShopCart_Pickaxe
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ShopCart_Pickaxe_BaseMap.png
+
+newmtl PalletBox_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PalletBox_01_BaseMap.png
+
+newmtl PrisonLamp_03
+Kd 0.7421 0.7421 0.7421
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PrisonLamp_01_BaseMap.png
+
+newmtl PaintTools_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PaintTools_01_BaseMap.png
+
+newmtl WoodTrimSheet_01_Pale_02
+Kd 0.7410 0.7236 0.7005
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WoodTrimSheet_01_BaseMap.png
+
+newmtl ConstructionHelmet_01_Orange
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ConstructionHelmet_01_BaseMap.png
+
+newmtl Box_09
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Box_09_BaseMap.png
+
+newmtl VideoDevices_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/VideoDevices_01_BaseMap.png
+
+newmtl PrisonTextile_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PrisonTextile_01_BaseMap.png
+
+newmtl PrisonMisc_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PrisonMisc_01_BaseMap.png
+
+newmtl CordlessDrill_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CordlessDrill_01_BaseMap.png
+
+newmtl HoseReel_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/HoseReel_01_BaseMap.png
+
+newmtl FireExtinguisher_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/FireExtinguisher_01_BaseMap.png
+
+newmtl TableToolkit_01_Blue
+Kd 0.6902 0.8196 0.9569
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/TableToolkit_01_BaseMap.png
+
+newmtl Guitar_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Guitar_01_BaseMap.png
+
+newmtl BeamMetal_01_RedVCClean
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/BeamMetal_01_BaseMap.png
+
+newmtl DoorSingleMetal_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/DoorSingleMetal_02_BaseMap.png
+
+newmtl ProtectionBox_Led_Green
+Kd 0.5801 1.0000 0.1961
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl ProtectionBox
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ProtectionBox_BaseMap.png
+
+newmtl ProtectionBox_Glass
+Kd 0.6604 0.6604 0.6604
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ProtectionBox_BaseMap.png
+
+newmtl Generator_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Generator_02_BaseMap.png
+
+newmtl PrisonPhone_01_Black
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PrisonPhone_01_BaseMap.png
+
+newmtl CardboardBox_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CardboardBox_01_BaseMap.png
+
+newmtl HouseLayout_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/HouseLayout_01_BaseMap.png
+
+newmtl CollectionsTable_01_Grades
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CollectionsTable_01_Grades_BaseMap.png

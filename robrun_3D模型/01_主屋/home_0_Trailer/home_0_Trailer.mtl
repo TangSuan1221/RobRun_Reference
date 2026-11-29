@@ -1,0 +1,1283 @@
+# ROB RUN materials for home_0_Trailer
+
+newmtl CardboardBox_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CardboardBox_01_BaseMap.png
+
+newmtl HouseLayout_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/HouseLayout_01_BaseMap.png
+
+newmtl CollectionsTable_01_Grades
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CollectionsTable_01_Grades_BaseMap.png
+
+newmtl Trailer_Ventilation_Yellow
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Trailer_Ventilation_BaseMap.png
+
+newmtl PlayerCommode_01_Brown
+Kd 0.9528 0.6622 0.5169
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PlayerCommode_01_BaseMap.png
+
+newmtl PlayerCommode_01_Shadow
+Kd 0.8396 0.6527 0.5426
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PlayerCommode_01_BaseMap.png
+
+newmtl PlayerCommode_01_Black
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Simple_Black.png
+
+newmtl UniversalDetails_01_MetalBronze
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/UniversalDetails_01_BaseMap.png
+
+newmtl CorrugatedHose_01_Black
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CorrugatedHose_01_BaseMap.png
+
+newmtl UniversalDetails_01_PaintedBlack
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/UniversalDetails_01_BaseMap.png
+
+newmtl Toilet_01
+Kd 1.0000 0.9925 0.9481
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Toilet_01_BaseMap.png
+
+newmtl GlassWindow_Plot_02
+Kd 0.3098 0.3098 0.3098
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Bump -bm 1.000000 textures/Vfx_Noise_Normal.png
+
+newmtl PlotDecals_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Decals_Atlas_03_BaseMap.png
+
+newmtl PlanningBoard_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PlanningBoard_01_BaseMap.png
+
+newmtl Furniture_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Furniture_01_BaseMap.png
+
+newmtl TileMarble_01
+Kd 0.8208 0.8208 0.8208
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/TileMarble_01_BaseMap.png
+
+newmtl MetalDetails_Trim_01_DarkBlue
+Kd 0.6557 0.6963 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalDetails_Trim_01_BaseMap.png
+
+newmtl GlassWindow_Plot_01
+Kd 0.2540 0.3113 0.3113
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Bump -bm 1.000000 textures/Vfx_Noise_Normal.png
+
+newmtl BeamMetal_01_TrailerWindows
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Bump -bm 1.000000 textures/BeamMetal_01_Normal.png
+
+newmtl ProtectionBox_Led_Green
+Kd 0.5801 1.0000 0.1961
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl ProtectionBox
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ProtectionBox_BaseMap.png
+
+newmtl ProtectionBox_Glass
+Kd 0.6604 0.6604 0.6604
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ProtectionBox_BaseMap.png
+
+newmtl MetalDetails_Trim_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalDetails_Trim_01_BaseMap.png
+
+newmtl Trailer_TrimDetails_03
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Trailer_TrimDetails_01_BaseMap.png
+
+newmtl Plywood_05
+Kd 0.7170 0.4651 0.2401
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Plywood_02_BaseMap.png
+
+newmtl Stove_02
+Kd 1.0000 0.9925 0.9481
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Stove_02_BaseMap.png
+
+newmtl PlotDecals_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Decals_Atlas_03_BaseMap.png
+
+newmtl BeamMetal_05
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/BeamMetal_05_BaseMap.png
+
+newmtl WallPaintedMetal_01_White
+Kd 0.9434 0.9434 0.9434
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WallPaintedMetal_White_BaseMap.png
+
+newmtl ArmoredGlass_Door
+Kd 0.4096 0.4848 0.4906
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ArmoredGlass_Door_BaseMap.png
+
+newmtl FacadeDetails
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/FacadeDetails_BaseMap.png
+
+newmtl WoodEdges_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WoodEdges_01_BaseColor.png
+
+newmtl Lit
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl Sink_02
+Kd 1.0000 0.9925 0.9481
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Sink_02_BaseMap.png
+
+newmtl PlayerLaptop_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PlayerLaptop_01_BaseMap.png
+
+newmtl PoopPile_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PoopPile_01_BaseMap.png
+
+newmtl Vfx_MoneyCounter_InsertCash
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/InsertCash_BaseMap.png
+
+newmtl MoneyCounter_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MoneyCounter_01_BaseMap.png
+
+newmtl MoneyPiles
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MoneyPiles_BaseMap.png
+
+newmtl MoneyFileFolders_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MoneyFileFolders_01_BaseMap.png
+
+newmtl Vfx_MoneyCounter_Counting
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/InsertCashCounting_BaseMap.png
+
+newmtl WoodTrimSheet_01
+Kd 0.8491 0.6879 0.5407
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WoodTrimSheet_01_BaseMap.png
+
+newmtl Tarp_01_GreenMatteWave
+Kd 0.8113 0.8113 0.8113
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Tarp_01_BaseMap.png
+
+newmtl DeckMetal_08_Damaged_Rust
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/DeckMetal_08_Clean_var01_BaseMap.png
+
+newmtl DeckMetal_Extension
+Kd 0.7358 0.7358 0.7358
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/DeckMetal_01_BaseMap.png
+
+newmtl Chain
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Chain_BaseMap.png
+
+newmtl BeamMetal_04_Black
+Kd 0.8504 0.9245 0.9184
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/BeamMetal_01_BaseMap.png
+
+newmtl Plywood_03_Dusting
+Kd 0.9623 0.8908 0.8306
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Plywood_06_BaseMap.png
+
+newmtl Tarp_01_GreenMatte
+Kd 0.8113 0.8113 0.8113
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Tarp_01_BaseMap.png
+
+newmtl DeckMetal_04
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/DeckMetal_04_BaseMap.png
+
+newmtl Trailer_TrimDetails_04
+Kd 0.7627 0.8048 0.8208
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Trailer_TrimDetails_01_BaseMap.png
+
+newmtl Trailer_TrimDetails_02
+Kd 0.7627 0.8048 0.8208
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Trailer_TrimDetails_01_BaseMap.png
+
+newmtl WallPaintedMetal_01
+Kd 0.5158 0.5935 0.6792
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WallPaintedMetal_White_BaseMap.png
+
+newmtl Trailer_Ventilation_Black
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Trailer_Ventilation_BaseMap.png
+
+newmtl PlotDecals_03 Variant
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Decals_Atlas_03_BaseMap.png
+
+newmtl ConcreteSlab_09
+Kd 0.5608 0.5608 0.5608
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ConcreteSlab_01_BaseMap.png
+
+newmtl ConcreteSlab_04
+Kd 0.7310 0.7188 0.7003
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ConcreteSlab_01_BaseMap.png
+
+newmtl ConcreteSlab_01
+Kd 0.7500 0.7292 0.6958
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ConcreteSlab_01_BaseMap.png
+
+newmtl ConcreteSlab_03
+Kd 0.7500 0.7292 0.6958
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ConcreteSlab_01_BaseMap.png
+
+newmtl Plywood_02
+Kd 0.8113 0.7146 0.5626
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Plywood_02_BaseMap.png
+
+newmtl Trailer_TrimDetails_01
+Kd 0.8679 0.6998 0.5527
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Trailer_TrimDetails_01_BaseMap.png
+
+newmtl WallPaperTrailer
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WallPaperTrailer_BaseMap.png
+
+newmtl WoodPlanks_13
+Kd 0.9059 0.6392 0.4039
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WoodPlanks_13_BaseMap.png
+
+newmtl Ceiling_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Ceiling_02_BaseMap.png
+
+newmtl DecorTile_04
+Kd 1.0000 0.8745 0.6196
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/DecorTile_04_BaseMap.png
+
+newmtl WoodPlanks_14
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WoodPlanks_14_BaseMap.png
+
+newmtl FloorTile_01
+Kd 1.0000 0.8941 0.7490
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/FloorTile_01_BaseMap.png
+
+newmtl FloorTileGlue_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/FloorTileGlue_01_BaseMap.png
+
+newmtl Trailer_WallMetal
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Trailer_WallMetal_BaseMap.png
+
+newmtl RoofPaintedMetal_White
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/RoofPaintedMetal_White_BaseMap.png
+
+newmtl Plywood_03_Sand
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Plywood_06_BaseMap.png
+
+newmtl BricksRock_02_GreySand
+Kd 0.5000 0.5000 0.5000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/BricksRock_02_BaseMap.png
+
+newmtl PrisonMisc_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PrisonMisc_01_BaseMap.png
+
+newmtl BathroomFittings_01
+Kd 1.0000 0.9925 0.9481
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/BathroomFittings_01_BaseMap.png
+
+newmtl PrisonTextile_01_Yellow
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PrisonTextile_01_BaseMap.png
+
+newmtl PrisonTextile_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PrisonTextile_01_BaseMap.png
+
+newmtl Clothes_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Clothes_01_BaseMap.png
+
+newmtl Clothes_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Clothes_01_BaseMap.png
+
+newmtl GlassWindow_Plot_03 Variant
+Kd 0.1724 0.2613 0.2925
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Bump -bm 1.000000 textures/Vfx_Noise_Normal.png
+
+newmtl Plastic_WhiteMilky
+Kd 0.8835 0.8933 0.8962
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Plastic_01_BaseMap.png
+
+newmtl TileMarble_02
+Kd 0.8208 0.8208 0.8208
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/TileMarble_03_BaseMap.png
+
+newmtl BathroomMisc_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/BathroomMisc_BaseMap.png
+
+newmtl Curtains_01
+Kd 0.8835 0.8933 0.8962
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Curtains_01_BaseMap.png
+
+newmtl BathroomFittings_Plastic_01
+Kd 0.0770 0.0835 0.0943
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Bump -bm 1.000000 textures/Vfx_Noise_Normal.png
+
+newmtl Curtains_02
+Kd 0.8835 0.8933 0.8962
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Bump -bm 1.000000 textures/Curtains_01_Normal.png
+# mask: textures/Curtains_01_MSA.png
+
+newmtl BathroomCarper_01
+Kd 1.0000 0.9925 0.9481
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/BathroomCarpet_01_BaseMap.png
+
+newmtl Boxes_Set
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Boxes_Set_BaseMap.png
+
+newmtl BooksMagazines_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/BooksMagazines_01_BaseMap.png
+
+newmtl Poster_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Poster_01_BaseMap.png
+
+newmtl WoodEdges_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WoodEdges_01_BaseColor.png
+
+newmtl Trailer_Radio
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Trailer_Radio_BaseMap.png
+
+newmtl Switches_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Switches_01_BaseMap.png
+
+newmtl CarNumber_01
+Kd 0.8835 0.8933 0.8962
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CarNumber_01_BaseMap.png
+
+newmtl Trailer_Lamp_02_TurnedOff
+Kd 0.9245 0.9233 0.9202
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Trailer_Lamp_02_BaseMap.png
+
+newmtl DeskLamp_01_Green
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/DeskLamp_01_BaseMap.png
+
+newmtl Kitchenware_01
+Kd 1.0000 0.9925 0.9481
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Kitchenware_01_BaseMap.png
+
+newmtl PrisonFood_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PrisonFood_01_BaseMap.png
+
+newmtl Kitchenware_02
+Kd 1.0000 0.9925 0.9481
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Kitchenware_01_BaseMap.png
+
+newmtl Carpet_01
+Kd 0.6012 0.7075 0.5974
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Carpet_01_BaseMap.png
+
+newmtl MailBox_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MailBox_01_BaseMap.png
+
+newmtl AirConditioner_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/AirConditioner_01_BaseMap.png
+
+newmtl Bottles
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Bottles_BaseMap.png
+
+newmtl Garbage_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Garbage_Atlas_02_BaseMap.png
+
+newmtl Garbage_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Garbage_Atlas_01_BaseMap.png
+
+newmtl Plywood_03
+Kd 0.9151 0.7277 0.4878
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Plywood_02_BaseMap.png
+
+newmtl KitchenHood_01
+Kd 1.0000 0.9925 0.9481
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/KitchenHood_01_BaseMap.png
+
+newmtl WindowPleats_01
+Kd 0.7059 0.5843 0.4588
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WindowPleats_01_BaseMap.png
+
+newmtl Pleats_01
+Kd 0.8113 0.8113 0.8113
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Pleats_01_BaseMap.png
+
+newmtl FanCeiling_01
+Kd 0.5283 0.3485 0.2168
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/FanCeiling_01_BaseMap.png
+
+newmtl Draft_Black_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl Draft_LightGray
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl Draft_Cream_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl UniversalDetails_01_PaintedWhite
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/UniversalDetails_01_BaseMap.png
+
+newmtl PrisonPoster_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PrisonPoster_02_BaseMap.png
+
+newmtl Cork_03
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Cork_03_BaseMap.png
+
+newmtl Certificates_01_Brown
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Certificates_01_BaseMap.png
+
+newmtl Certificates_01_WarmBrown Variant
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Certificates_01_BaseMap.png
+
+newmtl Certificates_01 Black
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Certificates_01_BaseMap.png
+
+newmtl Draft_Pink
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl Carpet_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Carpet_02_BaseMap.png
+
+newmtl Cardbord_01
+Kd 0.8835 0.8933 0.8962
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Cardboard_01_BaseColor.png
+
+newmtl Cardbord_02
+Kd 0.8835 0.8933 0.8962
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Cardboard_01_BaseColor.png
+
+newmtl AirConditionIndoor_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/AirConditionIndoor_01_BaseMap.png
+
+newmtl Trailer_Lamp_02
+Kd 0.9245 0.9233 0.9202
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Trailer_Lamp_02_BaseMap.png
+
+newmtl PropaneTank_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PropaneTank_01_BaseMap.png
+
+newmtl Trailer_Lamp_04
+Kd 0.9245 0.9233 0.9202
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Trailer_Lamp_04_BaseMap.png
+
+newmtl Trailer_Lamp_03
+Kd 0.9245 0.9233 0.9202
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Trailer_Lamp_03_BaseMap.png
+
+newmtl BedCloth_01
+Kd 1.0000 0.9925 0.9481
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Bed_BaseMap.png
+
+newmtl Lamp_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Lamp_01_BaseMap.png
+
+newmtl DesertGrassDry_01
+Kd 0.7453 0.5269 0.2426
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/DesertGrassDry_01_BaseMap.png
+
+newmtl AtlasWormwood
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Wormwood_BaseMap.png
+
+newmtl DesertGrassDry_02
+Kd 0.7453 0.5269 0.2426
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/DesertGrassDry_02_BaseMap.png
+
+newmtl DesertGrassDry_03
+Kd 0.7453 0.5269 0.2426
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/DesertGrassDry_03_BaseMap.png
+
+newmtl OldTires_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/OldTires_01_BaseMap.png
+
+newmtl SolarPanels_02
+Kd 0.3556 0.5000 0.6792
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/SolarPanels_02_BaseMap.png
+
+newmtl Ventilation_03_Dark
+Kd 0.9623 0.9623 0.9623
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Ventilation_03_BaseMap.png
+
+newmtl ElectricalDangerSigns_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ElectricalDangerSigns_01_BaseMap.png
+
+newmtl Boxes_Set_1
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Boxes_Set_BaseMap_1.png
+
+newmtl ControlTowerPlywood
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Plywood_06_BaseMap.png
+
+newmtl SatelliteDish_04
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/SatelliteDish_04_BaseMap.png
+
+newmtl Barrel_01
+Kd 1.0000 0.9925 0.9481
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Barrel_01_BaseMap.png
+
+newmtl ArmChair_01
+Kd 1.0000 0.9925 0.9481
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ArmChair_01_BaseMap.png
+
+newmtl AirConditionSmall_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/AirConditionSmall_02_BaseMap.png

@@ -1,0 +1,12 @@
+{
+ "name": "plot_unlock_builder",
+ "group": "08_建造预览",
+ "prefab": "Assets/Content/Generated/PlotUnlockBuilderEditorView/Runtime_PlotUnlockBuilderView.prefab",
+ "nodes_parts": 2,
+ "meshes": 2,
+ "vertices": 4805,
+ "triangles": 3622,
+ "materials": 7,
+ "textures": 6,
+ "obj_bytes": 584860
+}

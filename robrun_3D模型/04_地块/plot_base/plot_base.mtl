@@ -1,0 +1,73 @@
+# ROB RUN materials for plot_base
+
+newmtl SitePlan_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/SitePlan_01_BaseMap.png
+
+newmtl CollectionsTable_01
+Kd 0.8700 0.8700 0.8700
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CollectionsTable_01_BaseMap.png
+
+newmtl Workbench_Metal
+Kd 0.8200 0.8200 0.8200
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalShelving_01_BaseMap.png
+
+newmtl Table_Props_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Table_Props_01_BaseMap.png
+
+newmtl Table_Props_02
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Table_Props_02_BaseMap.png
+
+newmtl WoodTrimSheet_01_Dirty
+Kd 0.5804 0.4486 0.2838
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WoodTrimSheet_01_BaseMap.png
+
+newmtl CardboardBox_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CardboardBox_01_BaseMap.png
+
+newmtl Tape_Orange
+Kd 0.7300 0.3780 0.2336
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CautionTape_01_BaseMap.png

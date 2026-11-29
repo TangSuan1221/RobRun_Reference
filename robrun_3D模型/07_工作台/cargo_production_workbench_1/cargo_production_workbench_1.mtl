@@ -1,0 +1,109 @@
+# ROB RUN materials for cargo_production_workbench_1
+
+newmtl MetalShelving_01_Black_Red
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalShelving_01_BaseMap.png
+
+newmtl PlasticPanels_03_OrangeRed
+Kd 0.8353 0.7333 0.5922
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PlasticPanels_02_BaseMap.png
+
+newmtl WoodPlanks_15_DarkBrown
+Kd 0.7736 0.6575 0.4780
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WoodPlanks_15_BaseMap.png
+
+newmtl Pipes_01_Metal_YellowRed
+Kd 0.0000 0.7500 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Pipes_01_BaseMap.png
+
+newmtl MethLab_ElectircStuff_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MethLab_ElectircStuff_01_BaseMap.png
+
+newmtl CardboardBox_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CardboardBox_01_BaseMap.png
+
+newmtl Plywood_02_Dusting_Garage
+Kd 0.9245 0.9245 0.9245
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Plywood_06_BaseMap.png
+
+newmtl PlasticTank_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PlasticTank_01_BaseMap.png
+
+newmtl Motor_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Motor_01_BaseMap.png
+
+newmtl Ventilation_05
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Ventilation_05_BaseMap.png
+
+newmtl PanelPlastic_01_V2
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalChrome_01_BaseMap.png
+
+newmtl MetalShelving_01_Light
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalShelving_01_BaseMap.png

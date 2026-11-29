@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>ROB RUN · UI 组件库画廊</title>
+<link rel="stylesheet" href="rr-tokens.css">
+<link rel="stylesheet" href="rr-components.css">
+<style>
+  body { margin: 0; padding: 36px 44px 80px; background: #171514; color: #ede9e4;
+    font-family: var(--rr-font); }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  .lead { color: #9a9894; font-size: 14px; margin: 0 0 28px; line-height: 1.7; }
+  h2 { font-size: 12px; font-family: var(--rr-font-mono); letter-spacing: 1.6px;
+    text-transform: uppercase; color: #6b6866; border-bottom: 1px solid #333130;
+    padding-bottom: 6px; margin: 34px 0 14px; }
+  .row { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+  .stack { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+  .sw { display: flex; flex-wrap: wrap; gap: 8px; }
+  .sw div { width: 96px; border-radius: 6px; overflow: hidden; border: 1px solid #333130; }
+  .sw i { display: block; height: 46px; }
+  .sw span { display: block; padding: 4px 6px; font-family: var(--rr-font-mono);
+    font-size: 9.5px; color: #9a9894; background: #1e1b1a; }
+  .lbl { font-family: var(--rr-font-mono); font-size: 9.5px; color: #6b6866; }
+  .fs span { display: inline-block; margin-right: 18px; }
+  .hud-demo { position: relative; width: 100%; max-width: 1180px; aspect-ratio: 16/9;
+    background: #0b0a0a; border: 1px solid #333130; border-radius: 8px; overflow: hidden; }
+  .hud-demo > * { position: absolute; }
+</style>
+</head>
+<body>
+
+<h1>ROB RUN · UI 组件库</h1>
+<p class="lead">
+  尺寸与色值全部对齐实测值（39,509 个节点 / 616 类组件）。<br>
+  换风格只改 <code>rr-tokens.css</code>；组件层 <code>rr-components.css</code> 只放尺寸与结构。
+</p>
+
+<h2>1. 色板（实测占比）</h2>
+<div class="sw">
+  <div><i style="background:#ffffff"></i><span>#ffffff 39.3%</span></div>
+  <div><i style="background:#ede9e4"></i><span>#ede9e4 16.5%</span></div>
+  <div><i style="background:#171514"></i><span>#171514 12.8%</span></div>
+  <div><i style="background:#c5fb31"></i><span>#c5fb31 6.8% 主强调</span></div>
+  <div><i style="background:#9a9894"></i><span>#9a9894 6.0%</span></div>
+  <div><i style="background:#fe1e7c"></i><span>#fe1e7c 5.2% 次强调</span></div>
+  <div><i style="background:#ff4848"></i><span>#ff4848 3.9% 危险</span></div>
+  <div><i style="background:#262525"></i><span>#262525 3.4%</span></div>
+  <div><i style="background:#3a3a37"></i><span>#3a3a37 1.7%</span></div>
+  <div><i style="background:#4d4c4e"></i><span>#4d4c4e 1.0%</span></div>
+  <div><i style="background:#ffcb3e"></i><span>#ffcb3e 0.6% 货币</span></div>
+  <div><i style="background:#00a6ec"></i><span>#00a6ec 0.5% 信息</span></div>
+  <div><i style="background:#ff9635"></i><span>#ff9635 0.5% 警示</span></div>
+</div>
+
+<h2>2. 字号阶（实测 75 档 → 8 档）</h2>
+<div class="fs row">
+  <span class="rr-t-12">12 极小注脚</span>
+  <span class="rr-t-14">14 次要说明</span>
+  <span class="rr-t-16">16 正文基准</span>
+  <span class="rr-t-18">18 正文强调</span>
+  <span class="rr-t-24">24 区块标题</span>
+  <span class="rr-t-28">28 主数值</span>
+  <span class="rr-t-40">40 弹窗标题</span>
+  <span class="rr-t-50">50 特大数字</span>
+</div>
+
+<h2>3. 按钮（主 161×50 / 紧凑 98×42 / 触屏 300×46.5）</h2>
+<div class="row">
+  <button class="rr-btn">主按钮 161×50</button>
+  <button class="rr-btn rr-btn--compact">紧凑 98×42</button>
+  <button class="rr-btn rr-btn--touch">触屏 300×46.5</button>
+  <button class="rr-btn rr-btn--ghost">幽灵按钮</button>
+  <button class="rr-btn rr-btn--danger">危险</button>
+  <button class="rr-btn rr-btn--gold">货币</button>
+  <button class="rr-btn" disabled>禁用态</button>
+  <button class="rr-btn rr-btn--hold" style="width:200px">
+    长按 68% <span class="rr-btn__prog" style="width:68%"></span>
+  </button>
+</div>
+
+<h2>4. 输入 / 下拉 / 开关 / 滑块</h2>
+<div class="row">
+  <div class="stack">
+    <input class="rr-input" placeholder="输入框 574×50">
+    <input class="rr-input rr-input--lg rr-input--error" placeholder="错误态 600×60">
+  </div>
+  <div class="stack">
+    <div class="rr-dropdown"><span>下拉 340×57.5</span><span class="lbl">▾</span></div>
+    <div class="rr-toggle" data-on="1"><span>开关 340×53</span><span class="rr-toggle__knob"></span></div>
+    <div class="rr-slider"><div class="rr-slider__track"><div class="rr-slider__fill" style="width:62%"></div></div><div class="rr-slider__knob"></div></div>
+  </div>
+</div>
+
+<h2>5. 条状件（血条 284×12 / 护甲 338×10 / 细读条 1920×6）</h2>
+<div class="stack">
+  <div class="rr-hp"><div class="rr-hp__fill" style="width:72%"></div><div class="rr-hp__regen" style="left:72%;width:9%"></div></div>
+  <div class="rr-hp rr-hp--armor"><div class="rr-hp__fill" style="width:45%"></div></div>
+  <div class="rr-hp" data-state="low"><div class="rr-hp__fill" style="width:18%"></div></div>
+  <div class="rr-bar-thin" style="width:640px"><div class="rr-bar-thin__fill" style="width:38%"></div></div>
+</div>
+
+<h2>6. 图标阶（18 / 24 / 32 / 40 / 54 / 90 + 提示 33）</h2>
+<div class="row">
+  <div class="rr-ico-18" style="background:#c5fb31;border-radius:4px"></div>
+  <div class="rr-ico-24" style="background:#c5fb31;border-radius:4px"></div>
+  <div class="rr-ico-32" style="background:#c5fb31;border-radius:4px"></div>
+  <div class="rr-ico-40" style="background:#c5fb31;border-radius:4px"></div>
+  <div class="rr-ico-54" style="background:#c5fb31;border-radius:6px"></div>
+  <div class="rr-ico-90" style="background:#c5fb31;border-radius:8px"></div>
+  <div class="rr-target-hint">◎</div>
+  <div class="rr-badge-new">NEW</div>
+  <div class="rr-slot">▣<span class="rr-slot__count">×3</span></div>
+</div>
+
+<h2>7. 面板 / 弹窗卡</h2>
+<div class="row" style="align-items:flex-start">
+  <div class="rr-panel" style="width:340px">
+    <div class="rr-t-24">区块标题</div>
+    <div class="rr-t-14">容器内边距实测为左右 16 / 上下 4，同组控件间距 8。</div>
+    <hr class="rr-divider">
+    <div class="row"><span class="rr-t-28 rr-t-accent">1,280</span><span class="rr-t-14">信用点</span></div>
+  </div>
+  <div class="rr-card" style="width:600px">
+    <div class="rr-card__head">弹窗标题 40px</div>
+    <div class="rr-card__sub">弹窗主体实测 600×804（UIBlurReceiver），遮罩 1920×1080。</div>
+    <input class="rr-input" placeholder="输入框 574×50">
+    <div class="row">
+      <button class="rr-btn">确认</button>
+      <button class="rr-btn rr-btn--ghost">取消</button>
+    </div>
+  </div>
+</div>
+
+<h2>8. HUD 分区总装（1920×1080 布局还原）</h2>
+<div class="hud-demo">
+  <div class="rr-notify" style="left:0;top:210px">顶部通知带 · 1920×64 · 距顶 210</div>
+  <div class="rr-compass" style="left:330px;top:0">罗盘 1260×59 · 顶部居中贴边</div>
+  <div class="rr-hold-ring" style="left:910px;top:490px"><div class="rr-hold-ring__fill" style="--p:64%"></div></div>
+  <div class="rr-location" style="left:560px;bottom:146px">地点名 · 800×80 · 距底 146</div>
+  <div class="rr-bar-thin" style="left:0;bottom:7px"><div class="rr-bar-thin__fill" style="width:42%"></div></div>
+  <div class="lbl" style="right:16px;bottom:142px">跳过提示 200×36</div>
+  <div class="rr-target-hint" style="left:640px;top:320px">◎</div>
+  <div class="rr-hp" style="left:40px;bottom:64px"><div class="rr-hp__fill" style="width:76%"></div></div>
+  <div class="rr-hp rr-hp--armor" style="left:40px;bottom:44px"><div class="rr-hp__fill" style="width:52%"></div></div>
+</div>
+<p class="lbl" style="margin-top:10px">虚线框内为可玩视口：Y 274–854（高 580px）；顶部 0–274 与底部 934–1080 已被 HUD 占用。</p>
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+ "name": "outbuilding_meth_lab",
+ "group": "03_附属建筑",
+ "prefab": "Assets/Content/Generated/Plots/outbuilding_meth/outbuilding_meth_Runtime.prefab",
+ "nodes_parts": 42,
+ "meshes": 42,
+ "vertices": 13114,
+ "triangles": 9779,
+ "materials": 30,
+ "textures": 25,
+ "obj_bytes": 1608370
+}

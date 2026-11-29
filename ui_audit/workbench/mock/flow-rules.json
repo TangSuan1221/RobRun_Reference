@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "note": "页面流跳转启发式（规格 §4.4）。数据里没有任何 onClick 绑定，以下全部是【命名启发式】，可人工修正：改完保存即热更新。",
+  "rules": {
+    "close": "^(?:Bt|Btn|Button)?[_ ]?(?:Exit|Close|Cancel|Back(?!pack))|(?:Close|Exit)(?:Button)?$",
+    "submit": "(?:Confirm|Accept|Apply|Save|Submit)",
+    "open": [
+      "^(?:Bt|Btn|Button|Hint)[_ ]?([A-Za-z][A-Za-z0-9]{2,})",
+      "^([A-Za-z][A-Za-z0-9]{2,}?)[_ ]?Button$"
+    ],
+    "tab": "(?:Tab|Page|Step)"
+  },
+  "ruleNotes": {
+    "1": "按钮名匹配 Exit/Close/Cancel/Back → 关闭当前弹窗 / 返回上一页",
+    "2": "按钮名匹配 Confirm/Accept/Apply/Save/Submit → 提交并关闭",
+    "3": "按钮名 Bt<词>（扩展：Button<词> / Hint<词> / <词>Button）且存在 rootName 含该词的 *Dialog → 打开那个弹窗",
+    "3b": "（扩展兜底）没有 *Dialog 时，退到 rootName 含该词的 P/D 级根（如 Codex / ChatUi），标为 3b",
+    "4": "按钮名含 Tab / Page / Step → 切换当前页内的面板",
+    "5": "KeyboardMouse* ↔ Touch* 互为同页面变体 → 顶栏设备切换",
+    "6": "无匹配 → 只做 press 动效 + 右栏显示“未映射事件”"
+  },
+  "openFallback": true,
+  "compose": {
+    "KeyboardMouseBattleUi": ["KeyboardMouseTopBattleUI"],
+    "TouchBattleUi": ["TouchTopBattleUI"]
+  },
+  "composeNote": "同屏叠加层（推定）：游戏用多 Canvas 叠加，Top*UI 承载顶部通知条与屏幕中心长按环。工作台默认叠在战斗 HUD 上，可在顶栏关闭。",
+  "overrides": {}
+}

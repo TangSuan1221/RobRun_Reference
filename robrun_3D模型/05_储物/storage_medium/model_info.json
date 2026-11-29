@@ -1,0 +1,12 @@
+{
+ "name": "storage_medium",
+ "group": "05_储物",
+ "prefab": "Assets/Content/Generated/StorageBoxView/Runtime_StorageMedium_01.prefab",
+ "nodes_parts": 2,
+ "meshes": 2,
+ "vertices": 426,
+ "triangles": 418,
+ "materials": 1,
+ "textures": 1,
+ "obj_bytes": 51958
+}

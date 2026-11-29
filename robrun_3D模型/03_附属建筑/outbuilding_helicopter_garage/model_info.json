@@ -1,0 +1,12 @@
+{
+ "name": "outbuilding_helicopter_garage",
+ "group": "03_附属建筑",
+ "prefab": "Assets/Content/Generated/Plots/outbuilding_helicopter_garage/outbuilding_helicopter_garage_Runtime.prefab",
+ "nodes_parts": 9,
+ "meshes": 9,
+ "vertices": 5034,
+ "triangles": 4240,
+ "materials": 13,
+ "textures": 13,
+ "obj_bytes": 621959
+}

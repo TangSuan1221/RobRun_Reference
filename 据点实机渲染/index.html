@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>据点建造成果 · 实机渲染观察台 | ROB RUN 逆向</title>
+<link rel="stylesheet" href="./style.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three.module.js",
+    "three/addons/": "./vendor/addons/"
+  }
+}
+</script>
+</head>
+<body>
+
+<div id="boot-warn" hidden>
+  <div class="boot-card">
+    <h2>需要通过本地 HTTP 打开（file:// 会被浏览器的模块 CORS 拦掉）</h2>
+    <p>双击本目录下的 <b>启动预览.cmd</b>，它会起一个本地静态服务并自动打开页面。</p>
+    <p class="mono">或者手动执行：<code>python -m http.server 8787</code>（在本目录内），然后访问 <code>http://127.0.0.1:8787/index.html</code></p>
+  </div>
+</div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="dot"></span>
+    <h1>据点建造成果 · 实机渲染观察台</h1>
+    <span class="tag">ROB RUN 逆向资产</span>
+  </div>
+  <div class="stats" id="stats"></div>
+  <div class="mode-switch" id="modeSwitch">
+    <button data-mode="single" class="on">单体观察</button>
+    <button data-mode="plot">地块组装</button>
+  </div>
+</header>
+
+<main>
+  <aside class="col-list">
+    <div class="search-wrap">
+      <input id="search" type="search" placeholder="搜索中文 / 英文 / 槽位…" autocomplete="off" />
+    </div>
+    <div class="list-scroll" id="list"></div>
+  </aside>
+
+  <section class="col-view">
+    <div class="viewport">
+      <canvas id="gl"></canvas>
+
+      <div class="hud hud-tl">
+        <div class="hud-title" id="hudTitle">—</div>
+        <div class="hud-sub" id="hudSub"></div>
+      </div>
+
+      <div class="hud hud-tr" id="hudDims"></div>
+
+      <div class="loader" id="loader" hidden><div class="bar"><i></i></div><span id="loaderText">加载模型…</span></div>
+
+      <div class="hud hud-bl">
+        <div class="ctrl">
+          <button id="btnRotate" class="on" title="自动旋转">⟳ 自转</button>
+          <button id="btnWire" title="线框">▤ 线框</button>
+          <button id="btnGrid" class="on" title="1 米网格">▦ 1m 网格</button>
+          <button id="btnFrame" title="重置视角">⤢ 重置视角</button>
+          <button id="btnShot" title="存一张 PNG">⤓ 截图</button>
+        </div>
+        <div class="hint">拖拽旋转 · 滚轮缩放 · 右键平移 · ←/→ 切换资产</div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="col-info">
+    <div class="card" id="detail"></div>
+  </aside>
+</main>
+
+<footer class="bottombar">
+  <span>数据链路：Steam 客户端 <code>ROB RUN_Data/StreamingAssets/aa</code> → Addressables bundle → UnityPy 解包 → glTF 2.0（贴图内嵌）→ three.js 实机渲染</span>
+  <span class="sep">·</span>
+  <span>图标与命名来自官方 <code>robrun.info</code> 物品库；槽位枚举与数量来自 <code>out/il2cpp/dump.cs</code></span>
+</footer>
+
+<script>
+  if (location.protocol === 'file:') {
+    document.getElementById('boot-warn').hidden = false;
+  }
+</script>
+<script src="./data.js"></script>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

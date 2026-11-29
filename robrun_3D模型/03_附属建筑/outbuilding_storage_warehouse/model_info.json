@@ -1,0 +1,12 @@
+{
+ "name": "outbuilding_storage_warehouse",
+ "group": "03_附属建筑",
+ "prefab": "Assets/Content/Generated/Plots/outbuilding_storage_1/outbuilding_storage_1_Runtime.prefab",
+ "nodes_parts": 34,
+ "meshes": 34,
+ "vertices": 12890,
+ "triangles": 9188,
+ "materials": 29,
+ "textures": 23,
+ "obj_bytes": 1561154
+}

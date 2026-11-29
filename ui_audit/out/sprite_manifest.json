@@ -1,0 +1,3995 @@
+{
+"count": 570,
+"sprites": [
+{
+"name": "bag_21_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_1_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_15_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_7_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_7_type_1_paint_3",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_12_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_7_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_13_type_2_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_13_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_26_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_18_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_14_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_15_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_9_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_18_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_32_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_23_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "bag_33_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_bag",
+"variant": "qhd"
+},
+{
+"name": "beard_chevron_mustache",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_beard",
+"variant": "qhd"
+},
+{
+"name": "beard_circle",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_beard",
+"variant": "qhd"
+},
+{
+"name": "beard_english_mustache",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_beard",
+"variant": "qhd"
+},
+{
+"name": "beard_horseshoe",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_beard",
+"variant": "qhd"
+},
+{
+"name": "beard_anchor",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_beard",
+"variant": "qhd"
+},
+{
+"name": "no_beard",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_beard",
+"variant": "qhd"
+},
+{
+"name": "beard_full_beard",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_beard",
+"variant": "qhd"
+},
+{
+"name": "beard_bristle",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_beard",
+"variant": "qhd"
+},
+{
+"name": "body_2_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_18_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_2_type_1_paint_4",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_42_type_1_paint_3",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_24_type_1_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "prisonbody_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_12_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "prisonbody_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_2_type_1_paint_3",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_18_type_1_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_3_type_1_paint_4",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_19_type_1_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_22_type_2_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_19_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_5_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_18_type_1_paint_3",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_2_type_1_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_42_type_1_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_31_type_2_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_16_type_1_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_18_type_1_paint_4",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_31_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_cop",
+"w": 300.0,
+"h": 468.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_46_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_3_type_1_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_16_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_30_type_1_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_24_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_30_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_3_type_1_paint_3",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_33_type_2_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_42_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_28_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_16_type_1_paint_3",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "body_24_type_1_paint_3",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_body",
+"variant": "qhd"
+},
+{
+"name": "Emotion_14",
+"w": 192.0,
+"h": 208.0,
+"atlas": "ui-skincenter-icons_assets_emotions",
+"variant": "qhd"
+},
+{
+"name": "Emotion_10",
+"w": 192.0,
+"h": 208.0,
+"atlas": "ui-skincenter-icons_assets_emotions",
+"variant": "qhd"
+},
+{
+"name": "Emotion_18",
+"w": 194.0,
+"h": 210.0,
+"atlas": "ui-skincenter-icons_assets_emotions",
+"variant": "qhd"
+},
+{
+"name": "Emotion_13",
+"w": 192.0,
+"h": 208.0,
+"atlas": "ui-skincenter-icons_assets_emotions",
+"variant": "qhd"
+},
+{
+"name": "Emotion_15",
+"w": 194.0,
+"h": 210.0,
+"atlas": "ui-skincenter-icons_assets_emotions",
+"variant": "qhd"
+},
+{
+"name": "Emotion_9",
+"w": 192.0,
+"h": 208.0,
+"atlas": "ui-skincenter-icons_assets_emotions",
+"variant": "qhd"
+},
+{
+"name": "Emotion_17",
+"w": 194.0,
+"h": 210.0,
+"atlas": "ui-skincenter-icons_assets_emotions",
+"variant": "qhd"
+},
+{
+"name": "f_bag_13_type_2_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_7_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_15_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_21_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_23_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_7_type_1_paint_3",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_13_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_33_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_1_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_32_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_9_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_14_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_12_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_18_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_7_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_15_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_26_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_bag_18_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fbag",
+"variant": "qhd"
+},
+{
+"name": "f_body_18_type_1_paint_4",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_30_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_3_type_2_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_2_type_1_paint_4",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_prisonbody_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_16_type_1_paint_3",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_42_type_1_paint_3",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_24_type_1_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_24_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_18_type_1_paint_3",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_30_type_1_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_33_type_2_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_28_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_5_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_2_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_35_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_18_type_1_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_3_type_2_paint_3",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_2_type_1_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_19_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_42_type_1_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_2_type_1_paint_3",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_42_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_47_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_18_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_16_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_24_type_1_paint_3",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_3_type_2_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_16_type_1_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_19_type_2_paint_2",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_22_type_2_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_prisonbody_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_31_type_2_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_body_31_type_1_paint_1",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-skincenter-icons_assets_fbody",
+"variant": "qhd"
+},
+{
+"name": "f_bald_buzz_cut",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhair",
+"variant": "qhd"
+},
+{
+"name": "f_hair_mohawk",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhair",
+"variant": "qhd"
+},
+{
+"name": "f_no_hair",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhair",
+"variant": "qhd"
+},
+{
+"name": "f_hair_bob",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhair",
+"variant": "qhd"
+},
+{
+"name": "f_hair_slick_back",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhair",
+"variant": "qhd"
+},
+{
+"name": "f_hair_pixie_long",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhair",
+"variant": "qhd"
+},
+{
+"name": "f_hair_wolfcut_short",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhair",
+"variant": "qhd"
+},
+{
+"name": "f_hair_slick_back_bun",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhair",
+"variant": "qhd"
+},
+{
+"name": "f_head_3",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhead",
+"variant": "qhd"
+},
+{
+"name": "f_head_4",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhead",
+"variant": "qhd"
+},
+{
+"name": "f_head_7",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhead",
+"variant": "qhd"
+},
+{
+"name": "f_head_6",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhead",
+"variant": "qhd"
+},
+{
+"name": "f_head_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhead",
+"variant": "qhd"
+},
+{
+"name": "f_head_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhead",
+"variant": "qhd"
+},
+{
+"name": "f_head_5",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fhead",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_16",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_4",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_11",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_7",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_3",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_12",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_17",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_9",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "clear",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_14",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_10",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_8",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_13",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_5",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_6",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_makeup_15",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmakeup",
+"variant": "qhd"
+},
+{
+"name": "f_scar_09",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_scar_08",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_scar_14",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_mark_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_scar_13",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_scar_02",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_scar_05",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_scar_07",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_scar_03",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_scar_12",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_mark_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_scar_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_tatoo_sm_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_scar_10",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_tatoo_geometric_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_scar_04",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_scar_11",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_scar_06",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_clear",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_tatoo_scull_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_tatoo_spider_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_tatoo_love_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_tatoo_maori_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_tatoo_winner_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmark",
+"variant": "qhd"
+},
+{
+"name": "f_mask_44_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_11_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_31_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_38_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_34_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_3_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_20_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_33_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_3_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_44_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_27_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_10_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_18_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_44_type_1_paint_3",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_38_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_9_type_1_paint_3",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_12_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_16_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_28_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_19_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_10_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_27_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_21_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_6_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_13_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_17_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_15_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_7_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_36_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "f_mask_41_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_fmask",
+"variant": "qhd"
+},
+{
+"name": "bald_tribal",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_hair",
+"variant": "qhd"
+},
+{
+"name": "hair_balding_comb_over",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_hair",
+"variant": "qhd"
+},
+{
+"name": "no_hair",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_hair",
+"variant": "qhd"
+},
+{
+"name": "hair_undercut_top_knot",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_hair",
+"variant": "qhd"
+},
+{
+"name": "hair_undercut_slick_back",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_hair",
+"variant": "qhd"
+},
+{
+"name": "bald_receding_buzz_cut",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_hair",
+"variant": "qhd"
+},
+{
+"name": "hair_mop_top",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_hair",
+"variant": "qhd"
+},
+{
+"name": "bald_star",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_hair",
+"variant": "qhd"
+},
+{
+"name": "bald_buzz_cut",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_hair",
+"variant": "qhd"
+},
+{
+"name": "hair_mohawk",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_hair",
+"variant": "qhd"
+},
+{
+"name": "hair_slicked_back_middle_part",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_hair",
+"variant": "qhd"
+},
+{
+"name": "hair_classic_slick_back",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_hair",
+"variant": "qhd"
+},
+{
+"name": "head_9",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_head",
+"variant": "qhd"
+},
+{
+"name": "head_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_head",
+"variant": "qhd"
+},
+{
+"name": "head_6",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_head",
+"variant": "qhd"
+},
+{
+"name": "head_5",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_head",
+"variant": "qhd"
+},
+{
+"name": "head_10",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_head",
+"variant": "qhd"
+},
+{
+"name": "head_8",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_head",
+"variant": "qhd"
+},
+{
+"name": "head_4",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_head",
+"variant": "qhd"
+},
+{
+"name": "head_7",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_head",
+"variant": "qhd"
+},
+{
+"name": "head_3",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_head",
+"variant": "qhd"
+},
+{
+"name": "head_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_head",
+"variant": "qhd"
+},
+{
+"name": "keychain_29_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "keychain_46_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "keychain_17_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "keychain_15_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "keychain_39_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "keychain_45_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "keychain_42_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "keychain_52_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "no_charm",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "keychain_47_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "keychain_19_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "keychain_16_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "keychain_4_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "keychain_48_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "keychain_25_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "keychain_49_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_keychain",
+"variant": "qhd"
+},
+{
+"name": "scar_11",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "scar_02",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "scar_07",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "tatoo_spider_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "scar_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "tatoo_geometric_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "tatoo_winner_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "scar_09",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "tatoo_love_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "tatoo_maori_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "scar_14",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "scar_08",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "scar_04",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "tatoo_sm_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "scar_05",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "scar_13",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "clear",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "scar_03",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "scar_12",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "scar_10",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "scar_06",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "tatoo_scull_01",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mark",
+"variant": "qhd"
+},
+{
+"name": "mask_10_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_3_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_6_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_21_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_20_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_17_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_38_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_13_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_44_type_1_paint_3",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_27_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_34_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_38_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_3_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_11_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_28_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_33_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_12_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_15_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_7_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_9_type_1_paint_3",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_44_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_36_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_44_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_41_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_31_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_19_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_16_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_27_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_10_type_1_paint_2",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "mask_18_type_1_paint_1",
+"w": 256.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_mask",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Pistols",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Trust_No_One",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Shooter",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_No_risk",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Diamond",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Love_and_death",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Tattoo_B",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Temple",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Set_1_Abs",
+"w": 176.0,
+"h": 176.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Scorpion",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_L",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Fearless_1",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Watch",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Smile",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Crime",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Fearless_2",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Thorn",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Fire",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Eagle",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Crown",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_S",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Luck",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Funny_mask",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Spider",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_OG",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Grenade",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Roses",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_One_life",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_No_glory",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Back",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Skull_with_knives",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Bank",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "Tattoo_Sad_mask",
+"w": 176.0,
+"h": 172.0,
+"atlas": "ui-skincenter-icons_assets_tattoo",
+"variant": "qhd"
+},
+{
+"name": "buletti_soltempra_8",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "royal_e_2",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "romanov_r8_02",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "fukurou_tensa_1",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_wild_4",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "fukurou_spark_10",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "buletti_soltempra_1",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_titan_5",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "fukurou_tensa_9",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "royal_e_6",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "buletti_soltempra_4",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "romanov_r8_01",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_titan_3",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "royal_e_4",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "royal_j_2",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "royal_e_1",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "fukurou_tensa_5",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "royal_e_3",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "royal_j_4",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_wild_2",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "royal_j_6",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "buletti_soltempra_2",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_van_2",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "fukurou_tensa_2",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "buletti_soltempra_5",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "romanov_r8_04",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_van_1",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "fukurou_tensa_6",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "fukurou_tensa_3",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_titan_2",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_van_9",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_van_6",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "fukurou_spark_8",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_wild_6",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "buletti_soltempra_3",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_van_5",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_wild_1",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "fukurou_spark_11",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "romanov_r8_03",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "royal_e_5",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "buletti_soltempra_7",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_wild_8",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "fukurou_spark_6",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "royal_j_8",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "fukurou_tensa_4",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_wild_5",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "buletti_soltempra_6",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_titan_6",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_titan_4",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "royal_e_7",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "royal_j_5",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "royal_j_3",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_van_4",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_van_3",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_titan_7",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "royal_j_1",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "fukurou_spark_9",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "longhorn_titan_1",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "police_romanov_r22",
+"w": 512.0,
+"h": 256.0,
+"atlas": "ui-skincenter-icons_assets_vehicles",
+"variant": "qhd"
+},
+{
+"name": "AchievementBoard_Arrow4",
+"w": 656.0,
+"h": 56.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Egg",
+"w": 200.0,
+"h": 430.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_DownTile",
+"w": 64.0,
+"h": 144.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_HotelCarBG",
+"w": 1140.0,
+"h": 691.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_BMWBG",
+"w": 964.0,
+"h": 512.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Planning",
+"w": 888.0,
+"h": 336.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Skotch",
+"w": 415.0,
+"h": 69.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Photo_GlowSdf",
+"w": 356.0,
+"h": 458.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_DownShelf",
+"w": 1980.0,
+"h": 144.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Debt",
+"w": 498.0,
+"h": 436.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_HotelCar_GlowSdf",
+"w": 303.0,
+"h": 148.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_PhotoBG",
+"w": 616.0,
+"h": 820.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_AK47",
+"w": 960.0,
+"h": 328.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Photo",
+"w": 616.0,
+"h": 820.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_ShiyThings",
+"w": 340.0,
+"h": 352.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Arrow2",
+"w": 388.0,
+"h": 76.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_HotelCar",
+"w": 510.0,
+"h": 200.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Arrow5",
+"w": 54.0,
+"h": 244.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Dollar",
+"w": 240.0,
+"h": 376.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Gun",
+"w": 840.0,
+"h": 484.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_AK47_GlowSdf",
+"w": 528.0,
+"h": 212.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Mask_GlowSdf",
+"w": 328.0,
+"h": 412.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_BMW_GlowSdf",
+"w": 530.0,
+"h": 304.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Arrow3",
+"w": 672.0,
+"h": 64.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Arrow1",
+"w": 624.0,
+"h": 128.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_BMW",
+"w": 964.0,
+"h": 512.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Mask",
+"w": 560.0,
+"h": 728.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Drill",
+"w": 690.0,
+"h": 192.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_MaskBG",
+"w": 860.0,
+"h": 1040.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_EggsBG",
+"w": 1140.0,
+"h": 722.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Draft",
+"w": 512.0,
+"h": 512.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_AK47BG",
+"w": 1188.0,
+"h": 948.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Boss",
+"w": 360.0,
+"h": 496.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Brilliant",
+"w": 596.0,
+"h": 620.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "AchievementBoard_Egg_GlowSdf",
+"w": 148.0,
+"h": 263.0,
+"atlas": "ui-spriteatlas-4k_assets_assets_content_ui_sprites_4k_achievementboard_achievementboard_4k.spriteatlasv2",
+"variant": "4k"
+},
+{
+"name": "Bunker_IconRealm",
+"w": 52.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "CargoDiscount_IconRealm",
+"w": 53.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "Distributor_1_IconRealm",
+"w": 52.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "BlackMarket_IconRealm",
+"w": 52.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "DrugFarm_IconRealm",
+"w": 52.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "EquipmentFactory_2_IconRealm",
+"w": 52.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "BulletproofVestDiscount_IconRealm",
+"w": 53.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "WaterTower_IconRealm",
+"w": 52.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "MedicineDiscount_IconRealm",
+"w": 54.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "WeaponDiscount_IconRealm",
+"w": 52.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "Grenade_Add_IconRealm",
+"w": 53.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "Laboratory_IconRealm",
+"w": 52.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "ArmsFactory_IconRealm",
+"w": 52.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "MilitaryBase_IconRealm",
+"w": 52.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "WashingUp_IconRealm",
+"w": 56.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "Distributor_2_IconRealm",
+"w": 52.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "EquipmentFactory_1_IconRealm",
+"w": 52.0,
+"h": 52.0,
+"atlas": "ui-spriteatlas_assets_assets_content_ui_sprites_buildings",
+"variant": "qhd"
+},
+{
+"name": "MakingDrugs_Police",
+"w": 816.0,
+"h": 832.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "Judgment",
+"w": 2048.0,
+"h": 1024.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "MakingDrugs_Chase",
+"w": 816.0,
+"h": 832.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "PleadedGuilty",
+"w": 816.0,
+"h": 832.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "Bg_Screen_Common",
+"w": 1920.0,
+"h": 1080.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "CarTheft_Police",
+"w": 816.0,
+"h": 832.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "BgScreenVendor",
+"w": 1920.0,
+"h": 1080.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "CarTheft_Chase",
+"w": 816.0,
+"h": 832.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "Robbery_Chase",
+"w": 816.0,
+"h": 832.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "Robbery_Police",
+"w": 816.0,
+"h": 832.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "NotPleadGuilty",
+"w": 816.0,
+"h": 832.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "Baner_YouAreFree",
+"w": 1800.0,
+"h": 748.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "CarTheft",
+"w": 816.0,
+"h": 832.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "Robbery",
+"w": 816.0,
+"h": 832.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "MakingDrugs",
+"w": 816.0,
+"h": 832.0,
+"atlas": "ui-spriteatlas_assets_bigimages",
+"variant": "qhd"
+},
+{
+"name": "HallFame",
+"w": 1920.0,
+"h": 1080.0,
+"atlas": "ui-spriteatlas_assets_planningboardatlas_4k",
+"variant": "4k"
+},
+{
+"name": "Hotel",
+"w": 570.0,
+"h": 312.0,
+"atlas": "ui-spriteatlas_assets_planningboardatlas_4k",
+"variant": "4k"
+},
+{
+"name": "Bank",
+"w": 570.0,
+"h": 312.0,
+"atlas": "ui-spriteatlas_assets_planningboardatlas_4k",
+"variant": "4k"
+},
+{
+"name": "Museum",
+"w": 570.0,
+"h": 312.0,
+"atlas": "ui-spriteatlas_assets_planningboardatlas_4k",
+"variant": "4k"
+},
+{
+"name": "tag_12k_s_8",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "mc_10_s_7",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "drm_14_s_1",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "jp_7_s_3",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "rc_556_s_6",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "dp_9_s_2",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "sr_reaper_s_0",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "jp_7_s_1",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "pdw_90_s_0",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "drm_14_s_6",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "dp_9_s_3",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_12",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "mc_10_s_0",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "harris_500_s_5",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "lbr_44_s_1",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "harris_500_s_4",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_8",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "pdw_90_s_5",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "cb_45_s_3",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "ap_scalar_s_3",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "jp_7_s_2",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "pdw_90_s_7",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "sr_reaper_s_4",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "rc_556_s_5",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "mc_10_s_9",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "ap_scalar_s_0",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "tag_12k_s_4",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "jp_7_s_5",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "harris_500_s_2",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "rc_556_s_8",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "pdw_90_s_2",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "sr_reaper_s_6",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_9",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_7",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_5",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "mc_10_s_3",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "sr_reaper_s_5",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "lbr_44_s_3",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_14",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "tag_12k_s_0",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "mc_10_s_4",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "dp_9_s_0",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "harris_500_s_1",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "dp_9_s_1",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "pdw_90_s_4",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "tag_12k_s_3",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "sr_reaper_s_3",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "drm_14_s_0",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "rc_556_s_4",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "dp_9_s_5",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "mc_10_s_8",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "pdw_90_s_3",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_4",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "jp_7_s_4",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "drm_14_s_5",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "tag_12k_s_6",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "sr_reaper_s_1",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "rc_556_s_1",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "ap_scalar_s_2",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "cb_45_s_0",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "mc_10_s_1",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "pdw_90_s_1",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "sr_reaper_s_7",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "dp_9_s_4",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "cb_45_s_1",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "dp_9_s_7",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "ordr_12_s_0",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "tag_12k_s_5",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_6",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "dp_9_s_12",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "cb_45_s_4",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "rc_556_s_2",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "drm_14_s_4",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_15",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "lbr_44_s_2",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "pdw_90_s_6",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "ap_scalar_s_1",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_10",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "drm_14_s_2",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_0",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "dp_9_s_6",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "rc_556_s_0",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "harris_500_s_6",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "dp_9_s_8",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "rc_556_s_3",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "vulture_50_s_3",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "tag_12k_s_1",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_3",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "rc_556_s_7",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "dp_9_s_10",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "mc_10_s_5",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_1",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_13",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "lmg_s_0",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "star_h_s_0",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "drm_14_s_3",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "harris_500_s_0",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "cb_45_s_2",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "sr_reaper_s_2",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "jp_7_s_0",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "dp_9_s_9",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "tag_12k_s_2",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "vulture_50_s_0",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "harris_500_s_3",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "lbr_44_s_0",
+"w": 512.0,
+"h": 384.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_2",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "mc_10_s_6",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "kl_545_s_11",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "tag_12k_s_7",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+},
+{
+"name": "mc_10_s_2",
+"w": 512.0,
+"h": 239.0,
+"atlas": "ui-spriteatlas_assets_weaponsspriteatlas_4k",
+"variant": "4k"
+}
+]
+}

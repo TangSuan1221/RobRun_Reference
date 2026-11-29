@@ -1,0 +1,12 @@
+{
+ "name": "home_0_Trailer",
+ "group": "01_主屋",
+ "prefab": "Assets/Content/Generated/Plots/playerhousebase_00/playerhousebase_00_Runtime.prefab",
+ "nodes_parts": 377,
+ "meshes": 377,
+ "vertices": 123238,
+ "triangles": 105568,
+ "materials": 143,
+ "textures": 107,
+ "obj_bytes": 16881610
+}

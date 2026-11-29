@@ -1,0 +1,135 @@
+# ROB RUN materials for compound_wall_3_StoneFence
+
+newmtl HouseFurniture_03_Cottage
+Kd 0.3490 0.3182 0.2967
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/HouseFurniture_03_Trim_BaseMap.png
+
+newmtl PlasterWallGrainy_02
+Kd 0.9059 0.8627 0.8510
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PlasterWallGrainy_02_BaseMap.png
+
+newmtl PlasterWallGrainy_01
+Kd 0.9057 0.8612 0.8501
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/PlasterWallGrainy_01_BaseMap.png
+
+newmtl Marble_02_Brown
+Kd 0.3620 0.3440 0.3023
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Marble_02_BaseMap.png
+
+newmtl MetalAluminium_01
+Kd 0.7020 0.7294 0.7451
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalAluminium_01_BaseMap.png
+
+newmtl WoodPlanks_01_Bright
+Kd 0.8440 0.6974 0.5865
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/WoodPlanks_01_BaseMap.png
+
+newmtl BeamMetal_01
+Kd 0.7358 0.7317 0.7317
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/BeamMetal_01_BaseMap.png
+
+newmtl Fence_10
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Fence_01_BaseMap.png
+
+newmtl TileFacade_02_Metal
+Kd 0.6810 0.6810 0.6810
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/TileFacade_02_BaseMap.png
+
+newmtl GatesDrive
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/GatesDrive_BaseMap.png
+
+newmtl ProtectionBox_Led_Green
+Kd 0.5801 1.0000 0.1961
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl ProtectionBox
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ProtectionBox_BaseMap.png
+
+newmtl ProtectionBox_Glass
+Kd 0.6604 0.6604 0.6604
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ProtectionBox_BaseMap.png
+
+newmtl Hedge_Side
+Kd 0.4176 0.5340 0.7453
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Bush_BaseMap.png
+
+newmtl Hedge_Tile
+Kd 0.4157 0.5333 0.7451
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/Hedge_Tile_BaseMap.png

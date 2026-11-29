@@ -1,0 +1,118 @@
+# ROB RUN materials for outbuilding_helicopter_garage
+
+newmtl HelipadLight
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/HelipadLight_BaseMap.png
+
+newmtl RubberFloor_02
+Kd 0.8113 0.8113 0.8113
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/RubberFloor_02_BaseMap.png
+
+newmtl MarkingHelipad_Trim
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MarkingHelipad_Trim_BaseMap.png
+
+newmtl MetalHelipad_Trim
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalHelipad_Trim_BaseMap.png
+
+newmtl ConcreteTile_01
+Kd 0.9020 0.8784 0.8549
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ConcreteTile_01_BaseMap.png
+
+newmtl UniversalDetails_01_MetalSteel
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/UniversalDetails_01_BaseMap.png
+
+newmtl CorrugatedHose_01_Black
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CorrugatedHose_01_BaseMap.png
+
+newmtl MetalShelving_01_Painted
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalShelving_01_BaseMap.png
+
+newmtl ElectricalDangerSigns_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/ElectricalDangerSigns_01_BaseMap.png
+
+newmtl MetalBeam_04_Trim_Striped_Yellow
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/MetalBeam_04_Trim_Striped_BaseMap.png
+
+newmtl CarWasher_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/CarWasher_BaseMap_01.png
+
+newmtl LandingGear_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/LandingGear_01_BaseMap.png
+
+newmtl FireExtinguisher_01
+Kd 1.0000 1.0000 1.0000
+Ka 0.0000 0.0000 0.0000
+Ks 0.0500 0.0500 0.0500
+Ns 10.0
+d 1.0
+illum 2
+map_Kd textures/FireExtinguisher_01_BaseMap.png

@@ -1,0 +1,12 @@
+{
+ "name": "cargo_charge_lab_freezer_large",
+ "group": "07_工作台",
+ "prefab": "Assets/Content/Generated/CargoChargeWorkbenchView/Runtime_CargoChargeWorkbench_LabFreezer_Large.prefab",
+ "nodes_parts": 7,
+ "meshes": 7,
+ "vertices": 1109,
+ "triangles": 745,
+ "materials": 4,
+ "textures": 3,
+ "obj_bytes": 123805
+}

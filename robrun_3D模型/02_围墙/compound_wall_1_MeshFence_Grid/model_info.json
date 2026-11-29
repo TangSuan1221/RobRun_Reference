@@ -1,0 +1,12 @@
+{
+ "name": "compound_wall_1_MeshFence_Grid",
+ "group": "02_围墙",
+ "prefab": "Assets/Content/Generated/Plots/compound_wall_1/compound_wall_1_Runtime.prefab",
+ "nodes_parts": 83,
+ "meshes": 83,
+ "vertices": 32129,
+ "triangles": 27916,
+ "materials": 12,
+ "textures": 9,
+ "obj_bytes": 4317569
+}

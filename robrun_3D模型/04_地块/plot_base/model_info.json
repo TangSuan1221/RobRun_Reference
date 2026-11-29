@@ -1,0 +1,12 @@
+{
+ "name": "plot_base",
+ "group": "04_地块",
+ "prefab": "Assets/Content/Generated/Plots/Plot/Plot_Runtime.prefab",
+ "nodes_parts": 2,
+ "meshes": 2,
+ "vertices": 3233,
+ "triangles": 2958,
+ "materials": 8,
+ "textures": 8,
+ "obj_bytes": 409473
+}

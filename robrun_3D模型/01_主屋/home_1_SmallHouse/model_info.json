@@ -1,0 +1,12 @@
+{
+ "name": "home_1_SmallHouse",
+ "group": "01_主屋",
+ "prefab": "Assets/Content/Generated/Plots/playerhousebase_01/playerhousebase_01_Runtime.prefab",
+ "nodes_parts": 870,
+ "meshes": 870,
+ "vertices": 285081,
+ "triangles": 221131,
+ "materials": 209,
+ "textures": 152,
+ "obj_bytes": 38679607
+}

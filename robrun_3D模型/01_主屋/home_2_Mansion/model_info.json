@@ -1,0 +1,12 @@
+{
+ "name": "home_2_Mansion",
+ "group": "01_主屋",
+ "prefab": "Assets/Content/Generated/Plots/playerhousebase_02/playerhousebase_02_Runtime.prefab",
+ "nodes_parts": 355,
+ "meshes": 355,
+ "vertices": 180006,
+ "triangles": 126847,
+ "materials": 110,
+ "textures": 78,
+ "obj_bytes": 23527672
+}

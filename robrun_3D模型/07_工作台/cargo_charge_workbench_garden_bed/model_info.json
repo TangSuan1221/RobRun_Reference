@@ -1,0 +1,12 @@
+{
+ "name": "cargo_charge_workbench_garden_bed",
+ "group": "07_工作台",
+ "prefab": "Assets/Content/Generated/CargoChargeWorkbenchView/Runtime_CargoChargeWorkbench_01.prefab",
+ "nodes_parts": 9,
+ "meshes": 9,
+ "vertices": 8297,
+ "triangles": 7170,
+ "materials": 16,
+ "textures": 12,
+ "obj_bytes": 1045337
+}

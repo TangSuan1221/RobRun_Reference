@@ -1,0 +1,12 @@
+{
+ "name": "storage_small",
+ "group": "05_储物",
+ "prefab": "Assets/Content/Generated/StorageBoxView/Runtime_StorageSmall_01.prefab",
+ "nodes_parts": 2,
+ "meshes": 2,
+ "vertices": 408,
+ "triangles": 410,
+ "materials": 1,
+ "textures": 1,
+ "obj_bytes": 50040
+}

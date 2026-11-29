@@ -1,0 +1,12 @@
+{
+ "name": "outbuilding_plantation_growroom",
+ "group": "03_附属建筑",
+ "prefab": "Assets/Content/Generated/Plots/outbuilding_plantation/outbuilding_plantation_Runtime.prefab",
+ "nodes_parts": 131,
+ "meshes": 131,
+ "vertices": 67794,
+ "triangles": 62146,
+ "materials": 76,
+ "textures": 45,
+ "obj_bytes": 9300380
+}

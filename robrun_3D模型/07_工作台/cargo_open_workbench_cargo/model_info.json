@@ -1,0 +1,12 @@
+{
+ "name": "cargo_open_workbench_cargo",
+ "group": "07_工作台",
+ "prefab": "Assets/Content/Generated/CargoOpenWorkbenchView/Runtime_CargoOpenWorkbenchTable_01.prefab",
+ "nodes_parts": 3,
+ "meshes": 3,
+ "vertices": 10189,
+ "triangles": 8606,
+ "materials": 7,
+ "textures": 7,
+ "obj_bytes": 1278146
+}

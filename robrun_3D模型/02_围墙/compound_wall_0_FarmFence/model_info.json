@@ -1,0 +1,12 @@
+{
+ "name": "compound_wall_0_FarmFence",
+ "group": "02_围墙",
+ "prefab": "Assets/Content/Generated/Plots/compound_wall_0/compound_wall_0_Runtime.prefab",
+ "nodes_parts": 85,
+ "meshes": 85,
+ "vertices": 7108,
+ "triangles": 4234,
+ "materials": 1,
+ "textures": 1,
+ "obj_bytes": 823621
+}

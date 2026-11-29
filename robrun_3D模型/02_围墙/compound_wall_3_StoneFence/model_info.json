@@ -1,0 +1,12 @@
+{
+ "name": "compound_wall_3_StoneFence",
+ "group": "02_围墙",
+ "prefab": "Assets/Content/Generated/Plots/compound_wall_3/compound_wall_3_Runtime.prefab",
+ "nodes_parts": 157,
+ "meshes": 157,
+ "vertices": 80437,
+ "triangles": 54227,
+ "materials": 15,
+ "textures": 13,
+ "obj_bytes": 10072613
+}

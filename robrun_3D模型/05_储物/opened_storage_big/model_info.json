@@ -1,0 +1,12 @@
+{
+ "name": "opened_storage_big",
+ "group": "05_储物",
+ "prefab": "Assets/Content/Generated/StorageBoxView/Runtime_OpenedStorageBig_01.prefab",
+ "nodes_parts": 2,
+ "meshes": 2,
+ "vertices": 372,
+ "triangles": 268,
+ "materials": 1,
+ "textures": 1,
+ "obj_bytes": 41375
+}

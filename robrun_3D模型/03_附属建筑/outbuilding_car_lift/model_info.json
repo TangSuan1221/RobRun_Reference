@@ -1,0 +1,12 @@
+{
+ "name": "outbuilding_car_lift",
+ "group": "03_附属建筑",
+ "prefab": "Assets/Content/Generated/Plots/outbuilding_car_lift/outbuilding_car_lift_Runtime.prefab",
+ "nodes_parts": 27,
+ "meshes": 27,
+ "vertices": 6823,
+ "triangles": 4829,
+ "materials": 9,
+ "textures": 7,
+ "obj_bytes": 809137
+}

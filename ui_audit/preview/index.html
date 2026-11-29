@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ROB RUN · UI 组件库与屏幕范围浏览器</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="boot" class="boot"><div class="boot-card">
+  <b>正在载入 39,509 个 UI 组件节点…</b>
+  <span>数据源 <code>../out/ui_data.js</code>（约 14.5 MB，首次解析 1–3 秒）</span>
+</div></div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="dot"></span>
+    <h1>ROB RUN · UI 范围浏览</h1>
+    <span class="tag">REF 1920×1080</span>
+  </div>
+  <div class="stats" id="stats"></div>
+  <div class="modes" id="modes">
+    <button data-m="range" class="on">范围叠层</button>
+    <button data-m="heat">占用热图</button>
+    <button data-m="comps">组件库</button>
+    <button data-m="tokens">视觉令牌</button>
+    <button data-m="spec">规范</button>
+  </div>
+</header>
+
+<main>
+  <aside class="col-list">
+    <div class="search"><input id="search" type="search" placeholder="搜索根名 / 组件类 / 文本…"></div>
+    <div class="list" id="list"></div>
+  </aside>
+
+  <section class="col-view">
+    <div class="stage" id="stage">
+      <div class="wrap" id="wrap">
+        <div class="cv" id="cv"></div>
+      </div>
+      <div class="hud tl"><div class="hud-t" id="hudTitle">—</div><div class="hud-s" id="hudSub"></div></div>
+      <div class="hud tr" id="hudDims">—</div>
+      <div class="hud bl">
+        <div class="ctrl">
+          <button id="btnDepth">深度 3</button>
+          <button id="btnGrid">网格 8px</button>
+          <button id="btnLabels">名称</button>
+          <button id="btnSafe">安全区</button>
+          <button id="btnFit">适应</button>
+        </div>
+        <div class="hint" id="hint">悬停查范围 · 点击锁节点 · 滚轮缩放 · 拖拽平移</div>
+      </div>
+      <div class="legend" id="legend"></div>
+    </div>
+    <div class="pane" id="pane"></div>
+  </section>
+
+  <aside class="col-info"><div class="card" id="detail"></div></aside>
+</main>
+
+<footer class="bottombar">
+  <span id="footL">—</span>
+  <span class="sep"></span>
+  <span id="footR">提取自 10 个 Addressables 包 · UnityPy 1.25.4 · 锚点已全部解算为绝对矩形</span>
+</footer>
+
+<script src="../out/ui_data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
