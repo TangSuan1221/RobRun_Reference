@@ -23,3 +23,6 @@ __pycache__/
 node_modules/
 dist/
 *.tsbuildinfo
+
+# 临时裁图与核对产物（.tmp_mapcrops/ 下的 crop、标注图属一次性中间物）
+/.tmp_mapcrops/
